@@ -4,15 +4,15 @@ Repositório com **760 soluções aceitas** em **516 problemas distintos** da pl
 
 ### 📌 Progresso Geral
 ![Total Submissões](https://img.shields.io/badge/Submissões%20Aceitas-760-blue)
-![Problemas Resolvidos](https://img.shields.io/badge/Problemas%20Resolvidos-516%20de%202,443%20(21.1%25)-brightgreen)
+![Problemas Resolvidos](https://img.shields.io/badge/Problemas%20Resolvidos-516%20de%202,443%20%2821.1%25%29-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Ativo-success)
 
 ### 🏷️ Progresso por Categoria
-[![SQL](https://img.shields.io/badge/SQL-52%20de%2052%20(100%)-success)](SQL/)
-[![Iniciante](https://img.shields.io/badge/Iniciante-319%20de%20325%20(98.2%)-brightgreen)](Iniciante/)
-[![Strings](https://img.shields.io/badge/Strings-139%20de%20156%20(89.1%)-blue)](Strings/)
-[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-5%20de%20859%20(0.6%)-orange)](Ad-Hoc/)
-[![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20(0.5%)-yellow)](Paradigmas/)
+[![SQL](https://img.shields.io/badge/SQL-52%20de%2052%20%28100%25%29-success)](SQL/)
+[![Iniciante](https://img.shields.io/badge/Iniciante-319%20de%20325%20%2898.2%25%29-brightgreen)](Iniciante/)
+[![Strings](https://img.shields.io/badge/Strings-139%20de%20156%20%2889.1%25%29-blue)](Strings/)
+[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-5%20de%20859%20%280.6%25%29-orange)](Ad-Hoc/)
+[![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20%280.5%25%29-yellow)](Paradigmas/)
 
 ---
 
@@ -44,14 +44,14 @@ Todos os arquivos de código possuem um **cabeçalho padronizado** com metadados
 
 ## 📊 Progresso por Categoria
 
-| Categoria | Exercícios Feitos de Totais | Progresso (%) | Soluções Aceitas |
-|:---|:---:|:---:|:---:|
-| **Iniciante** | **319** de 325 | 98.2% | 561 |
-| **Strings** | **139** de 156 | 89.1% | 139 |
-| **SQL** | **52** de 52 | 100.0% 🏆 | 53 |
-| **Ad-Hoc** | **5** de 859 | 0.6% | 5 |
-| **Paradigmas** | **1** de 221 | 0.5% | 2 |
-| **Total** | **516 de 2,443** | **21.1%** | **760** |
+| Categoria | Exercícios Feitos de Totais | Progresso (%) |
+|:---|:---:|:---:|
+| **Iniciante** | **319** de 325 | 98.2% |
+| **Strings** | **139** de 156 | 89.1% |
+| **SQL** | **52** de 52 | 100.0% 🏆 |
+| **Ad-Hoc** | **5** de 859 | 0.6% |
+| **Paradigmas** | **1** de 221 | 0.5% |
+| **Total** | **516 de 2,443** | **21.1%** |
 
 ---
 
