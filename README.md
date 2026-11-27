@@ -2,10 +2,17 @@
 
 Repositório com **760 soluções aceitas** em **516 problemas distintos** da plataforma [beecrowd](https://judge.beecrowd.com/) (antigo URI Online Judge), organizados por **Categoria**, **Nível de Dificuldade** e **Linguagem**.
 
-![Status](https://img.shields.io/badge/Status-Concluído-success)
+### 📌 Progresso Geral
 ![Total Submissões](https://img.shields.io/badge/Submissões%20Aceitas-760-blue)
-![Problemas Únicos](https://img.shields.io/badge/Problemas%20Resolvidos-516-brightgreen)
-![Níveis](https://img.shields.io/badge/Dificuldade-Nível%201%20a%2010-orange)
+![Problemas Resolvidos](https://img.shields.io/badge/Problemas%20Resolvidos-516%20de%202,443%20(21.1%25)-brightgreen)
+![Status](https://img.shields.io/badge/Status-Ativo-success)
+
+### 🏷️ Progresso por Categoria
+[![SQL](https://img.shields.io/badge/SQL-52%20de%2052%20(100%)-success)](SQL/)
+[![Iniciante](https://img.shields.io/badge/Iniciante-319%20de%20325%20(98.2%)-brightgreen)](Iniciante/)
+[![Strings](https://img.shields.io/badge/Strings-139%20de%20156%20(89.1%)-blue)](Strings/)
+[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-5%20de%20859%20(0.6%)-orange)](Ad-Hoc/)
+[![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20(0.5%)-yellow)](Paradigmas/)
 
 ---
 
@@ -35,34 +42,34 @@ Todos os arquivos de código possuem um **cabeçalho padronizado** com metadados
 
 ---
 
-## 🎯 Distribuição por Nível de Dificuldade
+## 📊 Progresso por Categoria
 
-| Nível | Problemas Únicos | Total de Soluções | Distribuição | % dos Problemas |
-|:---:|:---:|:---:|:---|:---:|
-| **Nível 1** | 144 | 196 | `████░░░░░░░░░░░` | 27.9% |
-| **Nível 2** | 119 | 153 | `███░░░░░░░░░░░░` | 23.1% |
-| **Nível 3** | 78 | 127 | `██░░░░░░░░░░░░░` | 15.1% |
-| **Nível 4** | 62 | 101 | `██░░░░░░░░░░░░░` | 12.0% |
-| **Nível 5** | 46 | 66 | `█░░░░░░░░░░░░░░` | 8.9% |
-| **Nível 6** | 20 | 23 | `█░░░░░░░░░░░░░░` | 3.9% |
-| **Nível 7** | 15 | 41 | `░░░░░░░░░░░░░░░` | 2.9% |
-| **Nível 8** | 13 | 23 | `░░░░░░░░░░░░░░░` | 2.5% |
-| **Nível 9** | 12 | 23 | `░░░░░░░░░░░░░░░` | 2.3% |
-| **Nível 10** | 7 | 7 | `░░░░░░░░░░░░░░░` | 1.4% |
-| **Total** | **516** | **760** | | **100%** |
+| Categoria | Exercícios Feitos de Totais | Progresso (%) | Soluções Aceitas |
+|:---|:---:|:---:|:---:|
+| **Iniciante** | **319** de 325 | 98.2% | 561 |
+| **Strings** | **139** de 156 | 89.1% | 139 |
+| **SQL** | **52** de 52 | 100.0% 🏆 | 53 |
+| **Ad-Hoc** | **5** de 859 | 0.6% | 5 |
+| **Paradigmas** | **1** de 221 | 0.5% | 2 |
+| **Total** | **516 de 2,443** | **21.1%** | **760** |
 
 ---
 
-## 📊 Estatísticas por Categoria
+## 🎯 Distribuição por Nível de Dificuldade
 
-| Categoria | Problemas Únicos | Total de Soluções / Submissões |
-|:---|:---:|:---:|
-| **Ad-Hoc** | 5 | 5 |
-| **Iniciante** | 319 | 561 |
-| **Paradigmas** | 1 | 2 |
-| **SQL** | 52 | 53 |
-| **Strings** | 139 | 139 |
-| **Total** | **516** | **760** |
+| Nível | Problemas Resolvidos | Total de Soluções | % do Total Resolvido |
+|:---:|:---:|:---:|:---:|
+| **Nível 1** | 144 | 196 | 27.9% |
+| **Nível 2** | 119 | 153 | 23.1% |
+| **Nível 3** | 78 | 127 | 15.1% |
+| **Nível 4** | 62 | 101 | 12.0% |
+| **Nível 5** | 46 | 66 | 8.9% |
+| **Nível 6** | 20 | 23 | 3.9% |
+| **Nível 7** | 15 | 41 | 2.9% |
+| **Nível 8** | 13 | 23 | 2.5% |
+| **Nível 9** | 12 | 23 | 2.3% |
+| **Nível 10** | 7 | 7 | 1.4% |
+| **Total** | **516** | **760** | **100%** |
 
 ---
 
