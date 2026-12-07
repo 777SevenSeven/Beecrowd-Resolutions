@@ -15,9 +15,9 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 [![Overall Ranking](https://img.shields.io/badge/Overall%20Ranking-%23206%20%284,416.5%20pts%29-blueviolet)](https://judge.beecrowd.com/en/users/statistics/831411)
 ![Accepted Submissions](https://img.shields.io/badge/Accepted%20Submissions-866-blue)
 ![Solved Problems](https://img.shields.io/badge/Solved%20Problems-546%20of%202,443%20%2822.3%25%29-brightgreen)
-![Multi-Language](https://img.shields.io/badge/Multi--Language-143%20problems-teal)
+![Multi-Language](https://img.shields.io/badge/Multi--Language-143%20unique%20problems-teal)
 ![Languages and Tech](https://img.shields.io/badge/Languages%20%26%20Tech-8%20%287%20langs%20%2B%20SQL%29-informational)
-![Identified Techniques](https://img.shields.io/badge/Identified%20Techniques-49%20verified-orange)
+![Identified Algorithmic & Technical Concepts](https://img.shields.io/badge/Algorithmic%20%26%20Technical%20Concepts-49%20identified-orange)
 
 | Metric | Achievement | Context / Reference |
 |:---|:---|:---|
@@ -26,8 +26,8 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 | ✅ **Accepted Submissions** | **866** | Solutions validated by the online judge |
 | 🧩 **Unique Problems Solved** | **546 of 2,443** | **22.3%** of the entire Beecrowd catalog completed |
 | 💻 **Languages & Technologies** | **8** | **7** programming languages + **PostgreSQL (SQL)** |
-| 🔁 **Multi-Language Solutions** | **143 problems** | Solved in 2 to 7 different languages |
-| 🧠 **Identified Techniques** | **49 topics** | Algorithms, data structures, and SQL features verified in code |
+| 🔁 **Multi-Language Solutions** | **143 unique problems** | **143** unique problems with accepted solutions in at least two different programming languages |
+| 🧠 **Identified Algorithmic & Technical Concepts** | **49 topics** | Algorithms, data structures, programming fundamentals, and SQL features verified in code |
 
 > *Reference date for ranking and metrics: **December 7, 2026**.*
 
