@@ -1,11 +1,33 @@
 # 🐝 Beecrowd Solutions
 
-Repositório com **866 soluções aceitas** em **546 problemas distintos** da plataforma [beecrowd](https://judge.beecrowd.com/) (antigo URI Online Judge), organizados por **Categoria**, **Nível de Dificuldade** e **Linguagem**.
+**André Queiroz** · Estudante de Engenharia da Computação na **UTFPR**
 
-### 📌 Progresso Geral
-![Total Submissões](https://img.shields.io/badge/Submissões%20Aceitas-866-blue)
+Repositório público com **866 soluções aceitas** em **546 problemas distintos** da plataforma [beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411) (antigo URI Online Judge), documentando minha evolução em programação competitiva, algoritmos, estruturas de dados e SQL — organizado por **Categoria**, **Nível de Dificuldade** e **Linguagem**.
+
+---
+
+## 🏆 Destaques
+
+[![Ranking UTFPR](https://img.shields.io/badge/Ranking%20UTFPR-Top%202%20%284.031%20estudantes%29-gold)](https://judge.beecrowd.com/pt/users/university/utfpr)
+[![Ranking Geral](https://img.shields.io/badge/Ranking%20Geral%20Beecrowd-206º%20lugar-blueviolet)](https://judge.beecrowd.com/pt/users/statistics/831411)
+![Submissões Aceitas](https://img.shields.io/badge/Submissões%20Aceitas-866-blue)
 ![Problemas Resolvidos](https://img.shields.io/badge/Problemas%20Resolvidos-546%20de%202,443%20%2822.3%25%29-brightgreen)
-![Status](https://img.shields.io/badge/Status-Ativo-success)
+![Linguagens e Tecnologias](https://img.shields.io/badge/Linguagens%20%26%20Tecnologias-8%20%287%20langs%20%2B%20SQL%29-informational)
+![Algoritmos e Técnicas](https://img.shields.io/badge/Algoritmos%20%26%20Técnicas-49%20mapeados-orange)
+
+| Indicador | Resultado | Contexto / Referência |
+|:---|:---|:---|
+| 🏆 **Ranking Institucional (UTFPR)** | **Top 2** | Classificação na UTFPR entre **4.031 estudantes** na Beecrowd |
+| 🌎 **Ranking Geral da Plataforma** | **206º lugar** | **4.416,5 pontos** ([Perfil Beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411)) |
+| ✅ **Submissões Aceitas** | **866** | Soluções validadas pelo juiz online |
+| 🧩 **Problemas Únicos Resolvidos** | **546 de 2,443** | **22.3%** de toda a plataforma concluída |
+| 💻 **Linguagens & Tecnologias** | **8** | **7** linguagens de programação + **PostgreSQL (SQL)** |
+| 🔁 **Soluções Multi-linguagem** | **143 problemas** | Resolvidos em 2 a 7 linguagens distintas |
+| 🧠 **Conhecimentos Verificados** | **49 técnicas** | Algoritmos, estruturas de dados e recursos SQL no código |
+
+> *Dados e classificações referentes à consulta em **07/12/2026**.*
+
+---
 
 ### 🏷️ Progresso por Categoria
 [![SQL](https://img.shields.io/badge/SQL-52%20de%2052%20%28100%25%29-success)](SQL/)
@@ -13,6 +35,138 @@ Repositório com **866 soluções aceitas** em **546 problemas distintos** da pl
 [![Strings](https://img.shields.io/badge/Strings-139%20de%20156%20%2889.1%25%29-blue)](Strings/)
 [![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-35%20de%20859%20%284.1%25%29-orange)](Ad-Hoc/)
 [![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20%280.5%25%29-yellow)](Paradigmas/)
+
+---
+
+## 📊 Progresso por Categoria
+
+| Categoria | Exercícios Feitos de Totais | Progresso (%) |
+|:---|:---:|:---:|
+| **Iniciante** | **319** de 325 | 98.2% |
+| **Strings** | **139** de 156 | 89.1% |
+| **SQL** | **52** de 52 | 100.0% 🏆 |
+| **Ad-Hoc** | **35** de 859 | 4.1% |
+| **Paradigmas** | **1** de 221 | 0.5% |
+| **Total** | **546 de 2,443** | **22.3%** |
+
+---
+
+## 🧠 Índice de Conhecimentos, Algoritmos & Técnicas
+
+Inventário **verificado diretamente nas soluções do repositório** e nos assuntos oficiais da plataforma Beecrowd (com classificação por análise de código para problemas originalmente marcados como *Desconhecido*).
+
+### 🧵 Algoritmos & Processamento de Strings
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| Processamento, Parsing & Manipulação de Strings | **144** | [`1024`](Strings/Nivel-5/1024.py), [`1120`](Strings/Nivel-5/1120.py), [`1168`](Strings/Nivel-3/1168.c), [`3508`](Strings/Nivel-2/3508.py), [`3532`](Strings/Nivel-2/3532.js) *(+139)* |
+| Trie (Árvore de Prefixos) | **6** | [`1284`](Strings/Nivel-6/1284.py), [`1313`](Strings/Nivel-9/1313/), [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166.py), [`3167`](Strings/Nivel-6/3167.py) *(+1)* |
+| Expressões Regulares (Regex) | **4** | [`1664`](Strings/Nivel-7/1664.py), [`2025`](Strings/Nivel-5/2025.py), [`2724`](Strings/Nivel-4/2724.java), [`2954`](Strings/Nivel-6/2954.py) |
+| Aho-Corasick (Multi-Pattern Matching) | **3** | [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166.py), [`3167`](Strings/Nivel-6/3167.py) |
+| Rolling Hash (Double Hashing) | **3** | [`1503`](Strings/Nivel-10/1503/), [`1859`](Strings/Nivel-10/1859/), [`3180`](Strings/Nivel-6/3180.py) |
+| Suffix Automaton (Autômato de Sufixos) | **3** | [`1335`](Strings/Nivel-10/1335/), [`1377`](Strings/Nivel-9/1377/), [`1530`](Strings/Nivel-9/1530/) |
+| Algoritmo de Booth (Rotação Lexicográfica) | **2** | [`2975`](Strings/Nivel-5/2975.cs), [`3313`](Strings/Nivel-4/3313.cs) |
+| KMP (Knuth-Morris-Pratt) | **2** | [`2975`](Strings/Nivel-5/2975.cs), [`3275`](Strings/Nivel-5/3275.cs) |
+| Suffix Array & LCP | **1** | [`3080`](Strings/Nivel-5/3080.cs) |
+| Z-Algorithm | **1** | [`3083`](Strings/Nivel-5/3083.cs) |
+
+### ⚡ Paradigmas, Ordenação & Busca
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| Ordenação (`Sort`, `Counting Sort` & Comparadores) | **24** | [`1284`](Strings/Nivel-6/1284.py), [`1335`](Strings/Nivel-10/1335/), [`1364`](Strings/Nivel-8/1364.py), [`3258`](Iniciante/Nivel-4/3258.java), [`3275`](Strings/Nivel-5/3275.cs) *(+19)* |
+| Algoritmos Gulosos (Greedy) | **6** | [`1222`](Strings/Nivel-6/1222.py), [`1519`](Strings/Nivel-6/1519.py), [`2187`](Ad-Hoc/Nivel-1/2187.cpp), [`3258`](Iniciante/Nivel-4/3258.java), [`3343`](Iniciante/Nivel-8/3343/) *(+1)* |
+| Programação Dinâmica (DP / Memoization) | **6** | [`1237`](Strings/Nivel-6/1237.py), [`1341`](Strings/Nivel-8/1341.py), [`1406`](Strings/Nivel-10/1406/), [`2785`](Iniciante/Nivel-4/2785.java), [`3042`](Paradigmas/Nivel-1/3042/) *(+1)* |
+| Simulação & Máquinas de Estado | **6** | [`1456`](Strings/Nivel-8/1456.py), [`1868`](Strings/Nivel-2/1868.cs), [`1973`](Iniciante/Nivel-7/1973/), [`3053`](Iniciante/Nivel-4/3053.java), [`3275`](Strings/Nivel-5/3275.cs) *(+1)* |
+| Busca Binária (Binary Search) | **4** | [`1237`](Strings/Nivel-6/1237.py), [`1503`](Strings/Nivel-10/1503/), [`1586`](Strings/Nivel-8/1586.py), [`2635`](Strings/Nivel-4/2635.cs) |
+| Força Bruta / Busca Completa | **3** | [`1556`](Strings/Nivel-8/1556.py), [`1737`](Strings/Nivel-4/1737.cs), [`2974`](Strings/Nivel-5/2974.py) |
+| LCS (Longest Common Subsequence) | **3** | [`1237`](Strings/Nivel-6/1237.py), [`1341`](Strings/Nivel-8/1341.py), [`2824`](Strings/Nivel-9/2824.py) |
+| Somas de Prefixo / Sufixo | **3** | [`1586`](Strings/Nivel-8/1586.py), [`2715`](Iniciante/Nivel-7/2715/), [`3089`](Iniciante/Nivel-7/3089/) |
+| Bubble Sort (Ordenação Manual) | **2** | [`2534`](Iniciante/Nivel-2/2534/), [`2775`](Iniciante/Nivel-4/2775/) |
+| Teoria dos Jogos (Sprague-Grundy) | **1** | [`1853`](Strings/Nivel-10/1853/) |
+
+### 🧱 Estruturas de Dados & Grafos
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| Matrizes & Grids 2D | **42** | [`1181`](Iniciante/Nivel-3/1181/), [`1182`](Iniciante/Nivel-2/1182.java), [`1183`](Iniciante/Nivel-4/1183.java), [`3167`](Strings/Nivel-6/3167.py), [`3347`](Strings/Nivel-3/3347.cs) *(+37)* |
+| Conjuntos (`Set` / `HashSet`) | **18** | [`1237`](Strings/Nivel-6/1237.py), [`1335`](Strings/Nivel-10/1335/), [`1386`](Strings/Nivel-10/1386/), [`2906`](Strings/Nivel-3/2906.cs), [`3180`](Strings/Nivel-6/3180.py) *(+13)* |
+| Vetores (Arrays) | **17** | [`1172`](Iniciante/Nivel-1/1172/), [`1173`](Iniciante/Nivel-1/1173.c), [`1174`](Iniciante/Nivel-3/1174/), [`2783`](Iniciante/Nivel-2/2783.cpp), [`3089`](Iniciante/Nivel-7/3089/) *(+12)* |
+| Hash Maps / Dicionários (Frequência) | **9** | [`1313`](Strings/Nivel-9/1313/), [`1377`](Strings/Nivel-9/1377/), [`1386`](Strings/Nivel-10/1386/), [`1859`](Strings/Nivel-10/1859/), [`3118`](Strings/Nivel-5/3118.cs) *(+4)* |
+| Filas & Deques (Sliding Window) | **7** | [`1386`](Strings/Nivel-10/1386/), [`1853`](Strings/Nivel-10/1853/), [`3080`](Strings/Nivel-5/3080.cs), [`3250`](Iniciante/Nivel-1/3250.java), [`3252`](Iniciante/Nivel-1/3252.java) *(+2)* |
+| Pilhas (`Stack`) | **5** | [`1284`](Strings/Nivel-6/1284.py), [`1313`](Strings/Nivel-9/1313/), [`1456`](Strings/Nivel-8/1456.py), [`2055`](Strings/Nivel-5/2055.py), [`3493`](Iniciante/Nivel-2/3493.c) |
+| BFS & Busca em Grafos / Estados | **3** | [`1386`](Strings/Nivel-10/1386/), [`1853`](Strings/Nivel-10/1853/), [`3250`](Iniciante/Nivel-1/3250.java) |
+
+### 🧮 Matemática, Bitwise & Geometria
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| Geometria & Coordenadas | **7** | [`1015`](Iniciante/Nivel-1/1015/), [`1036`](Iniciante/Nivel-3/1036/), [`2203`](Iniciante/Nivel-4/2203/), [`2802`](Iniciante/Nivel-5/2802.cpp), [`2808`](Iniciante/Nivel-3/2808/) *(+2)* |
+| Bases Numéricas & Aritmética Modular | **6** | [`1848`](Iniciante/Nivel-3/1848/), [`1986`](Ad-Hoc/Nivel-1/1986.cpp), [`2336`](Strings/Nivel-7/2336.py), [`3142`](Iniciante/Nivel-1/3142.cpp), [`3508`](Strings/Nivel-2/3508.py) *(+1)* |
+| Bitmask & Operações Bit-a-Bit | **5** | [`1335`](Strings/Nivel-10/1335/), [`1341`](Strings/Nivel-8/1341.py), [`2093`](Strings/Nivel-10/2093/), [`2292`](Strings/Nivel-6/2292.py), [`2824`](Strings/Nivel-9/2824.py) |
+| Números Primos & Fatoração | **3** | [`1165`](Iniciante/Nivel-2/1165.c), [`2709`](Iniciante/Nivel-9/2709/), [`3506`](Iniciante/Nivel-2/3506.java) |
+| MDC / Teoria dos Números (`GCD`) | **2** | [`1664`](Strings/Nivel-7/1664.py), [`3348`](Iniciante/Nivel-3/3348.java) |
+| Problema de Josefo | **1** | [`3348`](Iniciante/Nivel-3/3348.java) |
+
+### 🗄️ Banco de Dados (PostgreSQL / SQL)
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| `JOIN`s (`INNER`, `LEFT`, `RIGHT`) | **30** | [`2605`](SQL/Nivel-4/2605.sql), [`2606`](SQL/Nivel-3/2606.sql), [`2609`](SQL/Nivel-6/2609.sql), [`3482`](SQL/Nivel-2/3482.sql), [`3492`](SQL/Nivel-1/3492.sql) *(+25)* |
+| Ordenação (`ORDER BY`) | **28** | [`2607`](SQL/Nivel-1/2607.sql), [`2616`](SQL/Nivel-5/2616.sql), [`2623`](SQL/Nivel-4/2623.sql), [`3492`](SQL/Nivel-1/3492.sql), [`3505`](SQL/Nivel-2/3505.sql) *(+23)* |
+| Funções Agregadas (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) | **16** | [`2609`](SQL/Nivel-6/2609.sql), [`2737`](SQL/Nivel-6/2737.sql), [`2738`](SQL/Nivel-4/2738.sql), [`3481`](SQL/Nivel-2/3481.sql), [`3492`](SQL/Nivel-1/3492.sql) *(+11)* |
+| Agrupamento (`GROUP BY`) | **12** | [`2609`](SQL/Nivel-6/2609.sql), [`2988`](SQL/Nivel-4/2988.sql), [`2989`](SQL/Nivel-7/2989.sql), [`3481`](SQL/Nivel-2/3481.sql), [`3492`](SQL/Nivel-1/3492.sql) *(+7)* |
+| Lógica Condicional (`CASE WHEN`) | **5** | [`2988`](SQL/Nivel-4/2988.sql), [`2997`](SQL/Nivel-9/2997.sql), [`3001`](SQL/Nivel-6/3001.sql), [`3481`](SQL/Nivel-2/3481.sql), [`3482`](SQL/Nivel-2/3482.sql) |
+| Tratamento de Nulos (`COALESCE`) | **5** | [`2989`](SQL/Nivel-7/2989.sql), [`2991`](SQL/Nivel-9/2991.sql), [`2992`](SQL/Nivel-7/2992.sql), [`2997`](SQL/Nivel-9/2997.sql), [`2999`](SQL/Nivel-5/2999.sql) |
+| Manipulação de Datas (`EXTRACT`, `TO_CHAR`) | **4** | [`2614`](SQL/Nivel-5/2614.sql), [`2616`](SQL/Nivel-5/2616.sql), [`2620`](SQL/Nivel-3/2620.sql), [`2738`](SQL/Nivel-4/2738.sql) |
+| União de Consultas (`UNION`) | **4** | [`2737`](SQL/Nivel-6/2737.sql), [`2740`](SQL/Nivel-5/2740.sql), [`2988`](SQL/Nivel-4/2988.sql), [`3483`](SQL/Nivel-2/3483.sql) |
+| Correspondência de Padrões (`LIKE`) | **3** | [`2606`](SQL/Nivel-3/2606.sql), [`2621`](SQL/Nivel-3/2621.sql), [`2742`](SQL/Nivel-5/2742.sql) |
+| Subconsultas (`Subqueries`) | **3** | [`2737`](SQL/Nivel-6/2737.sql), [`2740`](SQL/Nivel-5/2740.sql), [`3483`](SQL/Nivel-2/3483.sql) |
+| Window Functions (`OVER`, `ROW_NUMBER`) | **2** | [`2998`](SQL/Nivel-6/2998.sql), [`3492`](SQL/Nivel-1/3492.sql) |
+| Filtragem de Grupos (`HAVING`) | **1** | [`3492`](SQL/Nivel-1/3492.sql) |
+| Remoção de Duplicatas (`DISTINCT`) | **1** | [`3492`](SQL/Nivel-1/3492.sql) |
+
+### 📘 Fundamentos de Programação
+
+| Algoritmo / Técnica / Tema | Problemas | Exemplos no Repositório |
+|:---|:---:|:---|
+| Laços de Repetição & Acumuladores | **83** | [`1059`](Iniciante/Nivel-1/1059.c), [`1060`](Iniciante/Nivel-1/1060.c), [`1064`](Iniciante/Nivel-2/1064.c), [`3302`](Iniciante/Nivel-1/3302.cpp), [`3303`](Iniciante/Nivel-1/3303.cpp) *(+78)* |
+| Estruturas Condicionais (`if / else / switch`) | **51** | [`1035`](Iniciante/Nivel-2/1035.c), [`1036`](Iniciante/Nivel-3/1036/), [`1037`](Iniciante/Nivel-3/1037/), [`3147`](Iniciante/Nivel-1/3147.cpp), [`3301`](Iniciante/Nivel-1/3301.cpp) *(+46)* |
+| Lógica Sequencial & I/O Formatado | **36** | [`1000`](Iniciante/Nivel-5/1000/), [`1001`](Iniciante/Nivel-4/1001/), [`1002`](Iniciante/Nivel-4/1002/), [`3140`](Iniciante/Nivel-1/3140.cpp), [`3500`](Iniciante/Nivel-3/3500.cpp) *(+31)* |
+
+---
+
+## 💻 Linguagens & Tecnologias Utilizadas
+
+| Tipo | Linguagem / Tecnologia | Quantidade de Submissões |
+|:---|:---|:---:|
+| Linguagem de Programação | **C** | 262 |
+| Linguagem de Programação | **C++** | 223 |
+| Linguagem de Programação | **Java** | 123 |
+| Linguagem de Programação | **C#** | 84 |
+| Linguagem de Programação | **Python** | 71 |
+| Banco de Dados (SGBD) | **PostgreSQL (SQL)** | 53 |
+| Linguagem de Programação | **JavaScript** | 37 |
+| Linguagem de Programação | **TypeScript** | 13 |
+| **Total** | **8 tecnologias distintas** | **866** |
+
+---
+
+## 🎯 Distribuição por Nível de Dificuldade
+
+| Nível | Problemas Resolvidos | Total de Soluções | % do Total Resolvido |
+|:---:|:---:|:---:|:---:|
+| **Nível 1** | 174 | 226 | 31.9% |
+| **Nível 2** | 119 | 153 | 21.8% |
+| **Nível 3** | 78 | 127 | 14.3% |
+| **Nível 4** | 62 | 101 | 11.4% |
+| **Nível 5** | 46 | 66 | 8.4% |
+| **Nível 6** | 20 | 23 | 3.7% |
+| **Nível 7** | 15 | 41 | 2.7% |
+| **Nível 8** | 13 | 23 | 2.4% |
+| **Nível 9** | 12 | 56 | 2.2% |
+| **Nível 10** | 7 | 50 | 1.3% |
+| **Total** | **546** | **866** | **100%** |
 
 ---
 
@@ -42,56 +196,10 @@ Todos os arquivos de código possuem um **cabeçalho padronizado** com metadados
 
 ---
 
-## 📊 Progresso por Categoria
-
-| Categoria | Exercícios Feitos de Totais | Progresso (%) |
-|:---|:---:|:---:|
-| **Iniciante** | **319** de 325 | 98.2% |
-| **Strings** | **139** de 156 | 89.1% |
-| **SQL** | **52** de 52 | 100.0% 🏆 |
-| **Ad-Hoc** | **35** de 859 | 4.1% |
-| **Paradigmas** | **1** de 221 | 0.5% |
-| **Total** | **546 de 2,443** | **22.3%** |
-
----
-
-## 🎯 Distribuição por Nível de Dificuldade
-
-| Nível | Problemas Resolvidos | Total de Soluções | % do Total Resolvido |
-|:---:|:---:|:---:|:---:|
-| **Nível 1** | 174 | 226 | 31.9% |
-| **Nível 2** | 119 | 153 | 21.8% |
-| **Nível 3** | 78 | 127 | 14.3% |
-| **Nível 4** | 62 | 101 | 11.4% |
-| **Nível 5** | 46 | 66 | 8.4% |
-| **Nível 6** | 20 | 23 | 3.7% |
-| **Nível 7** | 15 | 41 | 2.7% |
-| **Nível 8** | 13 | 23 | 2.4% |
-| **Nível 9** | 12 | 56 | 2.2% |
-| **Nível 10** | 7 | 50 | 1.3% |
-| **Total** | **546** | **866** | **100%** |
-
----
-
-## 💻 Linguagens Utilizadas
-
-| Linguagem | Quantidade de Submissões |
-|:---|:---:|
-| C | 262 |
-| C++ | 223 |
-| Java | 123 |
-| C# | 84 |
-| Python | 71 |
-| PostgreSQL (SQL) | 53 |
-| JavaScript | 37 |
-| TypeScript | 13 |
-
----
-
 ## 📑 Índice de Exercícios Resolvidos
 
 <details>
-<summary><b>Clique para expandir a tabela completa com os problemas</b></summary>
+<summary><b>Clique para expandir a tabela completa com os 546 problemas</b></summary>
 
 <br>
 
