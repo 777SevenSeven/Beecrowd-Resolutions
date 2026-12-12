@@ -1,6 +1,6 @@
 # 🐝 Beecrowd Solutions
 
-**André Queiroz** · Computer Engineering Student at **UTFPR**
+**André Queiroz** · Computer Engineering Student at **UTFPR** · [🇧🇷 Versão em Português](README.pt-BR.md)
 
 > 🏆 **Top 2 at UTFPR** — Beecrowd Institutional Ranking (among **4,031 students**)  
 > 🌍 **#206 Overall Ranking** · **4,416.5 points** · 🔗 [View Official Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)
@@ -9,7 +9,7 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 
 ---
 
-## 🏆 Highlights
+## 🏆 Competitive Programming Achievements
 
 [![UTFPR Ranking](https://img.shields.io/badge/UTFPR%20Ranking-Top%202%20%284,031%20students%29-gold)](https://judge.beecrowd.com/en/users/university/utfpr)
 [![Overall Ranking](https://img.shields.io/badge/Overall%20Ranking-%23206%20%284,416.5%20pts%29-blueviolet)](https://judge.beecrowd.com/en/users/statistics/831411)
@@ -33,28 +33,39 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 
 ---
 
-## 📊 Progress by Category
+## 🧭 Quick Navigation
 
-[![SQL](https://img.shields.io/badge/SQL-52%20of%2052%20%28100%25%29-success)](SQL/)
-[![Beginner](https://img.shields.io/badge/Beginner-319%20of%20325%20%2898.2%25%29-brightgreen)](Iniciante/)
-[![Strings](https://img.shields.io/badge/Strings-139%20of%20156%20%2889.1%25%29-blue)](Strings/)
-[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-35%20of%20859%20%284.1%25%29-orange)](Ad-Hoc/)
-[![Paradigms](https://img.shields.io/badge/Paradigms-1%20of%20221%20%280.5%25%29-yellow)](Paradigmas/)
-
-| Category | Solved of Total | Progress (%) |
-|:---|:---:|:---:|
-| [**Beginner (Iniciante)**](Iniciante/) | **319** of 325 | 98.2% |
-| [**Strings**](Strings/) | **139** of 156 | 89.1% |
-| [**SQL**](SQL/) | **52** of 52 | 100.0% 🏆 |
-| [**Ad-Hoc**](Ad-Hoc/) | **35** of 859 | 4.1% |
-| [**Paradigms (Paradigmas)**](Paradigmas/) | **1** of 221 | 0.5% |
-| Graphs | **0** of 283 | 0.0% |
-| Mathematics | **0** of 278 | 0.0% |
-| Data Structures & Libraries | **0** of 184 | 0.0% |
-| Computational Geometry | **0** of 85 | 0.0% |
-| **Total** | **546 of 2,443** | **22.3%** |
+| Looking for... | Section |
+|:---|:---|
+| 🏆 Rankings, points & statistics | [Competitive Programming Achievements](#-competitive-programming-achievements) |
+| 💡 Selected advanced implementations | [Technical Highlights](#-technical-highlights) |
+| 🧠 Algorithms, data structures & SQL techniques | [Algorithmic & Technical Knowledge Index](#-algorithmic--technical-knowledge-index) |
+| 📊 Progress by category | [Progress by Category](#-progress-by-category) |
+| 💻 Language distribution | [Languages & Technologies Used](#-languages--technologies-used) |
+| 🎯 Difficulty distribution | [Difficulty Level Distribution](#-difficulty-level-distribution) |
+| 📑 All 546 solved problems | [Index of Solved Problems](#-index-of-solved-problems) |
+| 📁 How the repository is organized | [Folder Structure](#-folder-structure) |
 
 ---
+
+## ✨ Technical Highlights
+
+A curated selection of the most technically interesting implementations in this repository — advanced string algorithms, automata, game theory, and complex SQL. Every solution is accepted on Beecrowd and readable here.
+
+| Highlight | Techniques | Problems | Solutions in Repository |
+|:---|:---|:---|:---|
+| 🎮 **Automaton + Game Theory** | Aho-Corasick multi-pattern matching, Sprague-Grundy | [1853](https://judge.beecrowd.com/en/problems/view/1853) | [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/) — **7 languages** |
+| 🔁 **Suffix Automata** | Suffix automaton, substring counting | [1335](https://judge.beecrowd.com/en/problems/view/1335), [1377](https://judge.beecrowd.com/en/problems/view/1377), [1530](https://judge.beecrowd.com/en/problems/view/1530) | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/), [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/), [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
+| 🧂 **Rolling Hash** | Double hashing, substring search | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1859](https://judge.beecrowd.com/en/problems/view/1859), [3180](https://judge.beecrowd.com/en/problems/view/3180) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) — **7 languages**, [`Strings/Nivel-10/1859/`](Strings/Nivel-10/1859/), [`Strings/Nivel-6/3180.py`](Strings/Nivel-6/3180.py) |
+| 📚 **Suffix Array & LCP** | Suffix array construction, LCP array | [3080](https://judge.beecrowd.com/en/problems/view/3080) | [`Strings/Nivel-5/3080.cs`](Strings/Nivel-5/3080.cs) |
+| ⚡ **Z-Algorithm** | Linear-time pattern matching | [3083](https://judge.beecrowd.com/en/problems/view/3083) | [`Strings/Nivel-5/3083.cs`](Strings/Nivel-5/3083.cs) |
+| 🔄 **String Rotation** | Booth's algorithm, KMP | [2975](https://judge.beecrowd.com/en/problems/view/2975), [3313](https://judge.beecrowd.com/en/problems/view/3313), [3275](https://judge.beecrowd.com/en/problems/view/3275) | [`Strings/Nivel-5/2975.cs`](Strings/Nivel-5/2975.cs), [`Strings/Nivel-4/3313.cs`](Strings/Nivel-4/3313.cs), [`Strings/Nivel-5/3275.cs`](Strings/Nivel-5/3275.cs) |
+| 🧮 **Dynamic Programming** | DP, memoization, bitmask DP | [1406](https://judge.beecrowd.com/en/problems/view/1406), [1237](https://judge.beecrowd.com/en/problems/view/1237), [1341](https://judge.beecrowd.com/en/problems/view/1341), [3042](https://judge.beecrowd.com/en/problems/view/3042) | [`Strings/Nivel-10/1406/`](Strings/Nivel-10/1406/) — **7 languages**, [`Strings/Nivel-6/1237.py`](Strings/Nivel-6/1237.py), [`Strings/Nivel-8/1341.py`](Strings/Nivel-8/1341.py), [`Paradigmas/Nivel-1/3042/`](Paradigmas/Nivel-1/3042/) |
+| 🗄️ **Advanced SQL** | Window functions, `JOIN`s, aggregates, `CASE WHEN` | [3492](https://judge.beecrowd.com/en/problems/view/3492), [2998](https://judge.beecrowd.com/en/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problems (100%)** |
+| 🌐 **Polyglot Implementations** | Same problem accepted in 7 different languages | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1853](https://judge.beecrowd.com/en/problems/view/1853), [2093](https://judge.beecrowd.com/en/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
+
+---
+
 
 ## 🧠 Algorithmic & Technical Knowledge Index
 
@@ -143,6 +154,31 @@ Inventory of algorithms, data structures, and SQL techniques **identified and ve
 
 ---
 
+
+## 📊 Progress by Category
+
+[![SQL](https://img.shields.io/badge/SQL-52%20of%2052%20%28100%25%29-success)](SQL/)
+[![Beginner](https://img.shields.io/badge/Beginner-319%20of%20325%20%2898.2%25%29-brightgreen)](Iniciante/)
+[![Strings](https://img.shields.io/badge/Strings-139%20of%20156%20%2889.1%25%29-blue)](Strings/)
+[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-35%20of%20859%20%284.1%25%29-orange)](Ad-Hoc/)
+[![Paradigms](https://img.shields.io/badge/Paradigms-1%20of%20221%20%280.5%25%29-yellow)](Paradigmas/)
+
+| Category | Solved of Total | Progress (%) |
+|:---|:---:|:---:|
+| [**Beginner (Iniciante)**](Iniciante/) | **319** of 325 | 98.2% |
+| [**Strings**](Strings/) | **139** of 156 | 89.1% |
+| [**SQL**](SQL/) | **52** of 52 | 100.0% 🏆 |
+| [**Ad-Hoc**](Ad-Hoc/) | **35** of 859 | 4.1% |
+| [**Paradigms (Paradigmas)**](Paradigmas/) | **1** of 221 | 0.5% |
+| Graphs | **0** of 283 | 0.0% |
+| Mathematics | **0** of 278 | 0.0% |
+| Data Structures & Libraries | **0** of 184 | 0.0% |
+| Computational Geometry | **0** of 85 | 0.0% |
+| **Total** | **546 of 2,443** | **22.3%** |
+
+---
+
+
 ## 💻 Languages & Technologies Used
 
 | Type | Language / Technology | Accepted Submissions | Share (%) |
@@ -158,6 +194,7 @@ Inventory of algorithms, data structures, and SQL techniques **identified and ve
 | **Total** | **8 distinct technologies** | **866** | **100.0%** |
 
 ---
+
 
 ## 🎯 Difficulty Level Distribution
 
@@ -177,31 +214,6 @@ Inventory of algorithms, data structures, and SQL techniques **identified and ve
 
 ---
 
-## 📁 Folder Structure
-
-Solutions follow a consistent hierarchy grouped by **category**, **difficulty level**, and **problem ID** (when solved in multiple languages or attempts):
-
-```
-Beecrowd-Resolutions/
-├── <Category>/                      # Iniciante, Strings, SQL, Ad-Hoc, Paradigmas
-│   ├── Nivel-<1-10>/                # Subdivision by Beecrowd difficulty level
-│   │   ├── <ID>/                    # Folder created when solved in multiple languages/attempts
-│   │   │   ├── <ID>.cpp
-│   │   │   ├── <ID>.py
-│   │   │   └── <ID>.java
-│   │   └── <ID>.<ext>               # Single file when solved in one language
-```
-
-Every source file includes a standardized metadata header:
-```c
-/*
- * Beecrowd | 1001 - Extremamente Básico
- * Categoria: Iniciante | Nível 4 | Assunto: Sequencial
- * Link: https://judge.beecrowd.com/pt/problems/view/1001
- */
-```
-
----
 
 ## 📑 Index of Solved Problems
 
@@ -760,3 +772,31 @@ Every source file includes a standardized metadata header:
 | [3532](https://judge.beecrowd.com/en/problems/view/3532) | O H da Luana | Strings | Level 2 | JavaScript | [`Strings/Nivel-2/3532.js`](Strings/Nivel-2/3532.js) |
 
 </details>
+
+
+## 📁 Folder Structure
+
+Solutions follow a consistent hierarchy grouped by **category**, **difficulty level**, and **problem ID** (when solved in multiple languages or attempts):
+
+```
+Beecrowd-Resolutions/
+├── <Category>/                      # Iniciante, Strings, SQL, Ad-Hoc, Paradigmas
+│   ├── Nivel-<1-10>/                # Subdivision by Beecrowd difficulty level
+│   │   ├── <ID>/                    # Folder created when solved in multiple languages/attempts
+│   │   │   ├── <ID>.cpp
+│   │   │   ├── <ID>.py
+│   │   │   └── <ID>.java
+│   │   └── <ID>.<ext>               # Single file when solved in one language
+```
+
+Every source file includes a standardized metadata header:
+```c
+/*
+ * Beecrowd | 1001 - Extremamente Básico
+ * Categoria: Iniciante | Nível 4 | Assunto: Sequencial
+ * Link: https://judge.beecrowd.com/pt/problems/view/1001
+ */
+```
+
+---
+
