@@ -68,6 +68,10 @@ A curated selection of the most technically interesting implementations in this 
 | 🗄️ **Advanced SQL** | Window functions, `JOIN`s, aggregates, `CASE WHEN` | Window functions and multi-join queries — the entire SQL catalog is solved | [3492](https://judge.beecrowd.com/en/problems/view/3492), [2998](https://judge.beecrowd.com/en/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problems (100%)** |
 | 🌐 **Polyglot Implementations** | Same problem accepted in 7 different languages | Identical logic accepted in 7 languages — evidence of transferable mastery | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1853](https://judge.beecrowd.com/en/problems/view/1853), [2093](https://judge.beecrowd.com/en/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Demo: navigating to problem 1853 — Aho-Corasick + Sprague-Grundy accepted in 7 languages" width="80%">
+</p>
+
 ---
 
 

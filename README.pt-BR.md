@@ -68,6 +68,10 @@ Uma seleção das implementações tecnicamente mais interessantes deste reposit
 | 🗄️ **SQL Avançado** | Window functions, `JOIN`s, agregações, `CASE WHEN` | Window functions e consultas com múltiplos joins — o catálogo SQL inteiro está resolvido | [3492](https://judge.beecrowd.com/pt/problems/view/3492), [2998](https://judge.beecrowd.com/pt/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problemas (100%)** |
 | 🌐 **Implementações Poliglotas** | Mesmo problema aceito em 7 linguagens diferentes | Mesma lógica aceita em 7 linguagens — evidência de domínio transferível | [1503](https://judge.beecrowd.com/pt/problems/view/1503), [1853](https://judge.beecrowd.com/pt/problems/view/1853), [2093](https://judge.beecrowd.com/pt/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Demo: navegando até a solução do problema 1853 — Aho-Corasick + Sprague-Grundy aceito em 7 linguagens" width="80%">
+</p>
+
 ---
 
 
