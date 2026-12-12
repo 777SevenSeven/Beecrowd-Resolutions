@@ -2,7 +2,7 @@
 
 **André Queiroz** · Computer Engineering Student at **UTFPR** · [🇧🇷 Versão em Português](README.pt-BR.md)
 
-> 🏆 **Top 2 at UTFPR** — Beecrowd Institutional Ranking (among **4,031 students**)  
+> 🏆 **[Top 2 at UTFPR](https://judge.beecrowd.com/en/users/university/utfpr)** — Beecrowd Institutional Ranking (among **4,031 students**)  
 > 🌍 **#206 Overall Ranking** · **4,416.5 points** · 🔗 [View Official Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)
 
 Public technical portfolio with **866 accepted solutions** across **546 unique problems** on [beecrowd](https://judge.beecrowd.com/en/users/statistics/831411) (formerly URI Online Judge), documenting my progression in competitive programming, algorithms, data structures, and SQL — organized by **Category**, **Difficulty Level**, and **Programming Language**.
@@ -21,7 +21,7 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 
 | Metric | Achievement | Context / Reference |
 |:---|:---|:---|
-| 🏆 **Institutional Ranking (UTFPR)** | **Top 2** | UTFPR ranking on Beecrowd among **4,031 students** |
+| 🏆 **Institutional Ranking (UTFPR)** | **[Top 2](https://judge.beecrowd.com/en/users/university/utfpr)** | UTFPR ranking on Beecrowd among **4,031 students** |
 | 🌍 **Platform Overall Ranking** | **#206** | **4,416.5 points** ([Official Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)) |
 | ✅ **Accepted Submissions** | **866** | Solutions validated by the online judge |
 | 🧩 **Unique Problems Solved** | **546 of 2,443** | **22.3%** of the Beecrowd catalog (as of the reference date) |
