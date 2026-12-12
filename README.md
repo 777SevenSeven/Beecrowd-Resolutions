@@ -24,12 +24,16 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 | 🏆 **Institutional Ranking (UTFPR)** | **Top 2** | UTFPR ranking on Beecrowd among **4,031 students** |
 | 🌍 **Platform Overall Ranking** | **#206** | **4,416.5 points** ([Official Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)) |
 | ✅ **Accepted Submissions** | **866** | Solutions validated by the online judge |
-| 🧩 **Unique Problems Solved** | **546 of 2,443** | **22.3%** of the entire Beecrowd catalog completed |
+| 🧩 **Unique Problems Solved** | **546 of 2,443** | **22.3%** of the Beecrowd catalog (as of the reference date) |
 | 💻 **Languages & Technologies** | **8** | **7** programming languages + **PostgreSQL (SQL)** |
 | 🔁 **Multi-Language Solutions** | **143 unique problems** | **143** unique problems with accepted solutions in at least two different programming languages |
 | 🧠 **Identified Algorithmic & Technical Concepts** | **49 topics** | Algorithms, data structures, programming fundamentals, and SQL features verified in code |
 
-> *Reference date for ranking and metrics: **December 7, 2026**.*
+> *Metrics snapshot as of **December 7, 2026** — rankings and catalog totals may have changed since. This file is updated periodically.*
+
+<p align="center">
+  <img src="assets/banner.png" alt="Beecrowd Solutions — Top 2 UTFPR, #206 overall ranking, 866 accepted submissions, 546 problems solved" width="100%">
+</p>
 
 ---
 
@@ -52,17 +56,17 @@ Public technical portfolio with **866 accepted solutions** across **546 unique p
 
 A curated selection of the most technically interesting implementations in this repository — advanced string algorithms, automata, game theory, and complex SQL. Every solution is accepted on Beecrowd and readable here.
 
-| Highlight | Techniques | Problems | Solutions in Repository |
-|:---|:---|:---|:---|
-| 🎮 **Automaton + Game Theory** | Aho-Corasick multi-pattern matching, Sprague-Grundy | [1853](https://judge.beecrowd.com/en/problems/view/1853) | [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/) — **7 languages** |
-| 🔁 **Suffix Automata** | Suffix automaton, substring counting | [1335](https://judge.beecrowd.com/en/problems/view/1335), [1377](https://judge.beecrowd.com/en/problems/view/1377), [1530](https://judge.beecrowd.com/en/problems/view/1530) | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/), [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/), [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
-| 🧂 **Rolling Hash** | Double hashing, substring search | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1859](https://judge.beecrowd.com/en/problems/view/1859), [3180](https://judge.beecrowd.com/en/problems/view/3180) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) — **7 languages**, [`Strings/Nivel-10/1859/`](Strings/Nivel-10/1859/), [`Strings/Nivel-6/3180.py`](Strings/Nivel-6/3180.py) |
-| 📚 **Suffix Array & LCP** | Suffix array construction, LCP array | [3080](https://judge.beecrowd.com/en/problems/view/3080) | [`Strings/Nivel-5/3080.cs`](Strings/Nivel-5/3080.cs) |
-| ⚡ **Z-Algorithm** | Linear-time pattern matching | [3083](https://judge.beecrowd.com/en/problems/view/3083) | [`Strings/Nivel-5/3083.cs`](Strings/Nivel-5/3083.cs) |
-| 🔄 **String Rotation** | Booth's algorithm, KMP | [2975](https://judge.beecrowd.com/en/problems/view/2975), [3313](https://judge.beecrowd.com/en/problems/view/3313), [3275](https://judge.beecrowd.com/en/problems/view/3275) | [`Strings/Nivel-5/2975.cs`](Strings/Nivel-5/2975.cs), [`Strings/Nivel-4/3313.cs`](Strings/Nivel-4/3313.cs), [`Strings/Nivel-5/3275.cs`](Strings/Nivel-5/3275.cs) |
-| 🧮 **Dynamic Programming** | DP, memoization, bitmask DP | [1406](https://judge.beecrowd.com/en/problems/view/1406), [1237](https://judge.beecrowd.com/en/problems/view/1237), [1341](https://judge.beecrowd.com/en/problems/view/1341), [3042](https://judge.beecrowd.com/en/problems/view/3042) | [`Strings/Nivel-10/1406/`](Strings/Nivel-10/1406/) — **7 languages**, [`Strings/Nivel-6/1237.py`](Strings/Nivel-6/1237.py), [`Strings/Nivel-8/1341.py`](Strings/Nivel-8/1341.py), [`Paradigmas/Nivel-1/3042/`](Paradigmas/Nivel-1/3042/) |
-| 🗄️ **Advanced SQL** | Window functions, `JOIN`s, aggregates, `CASE WHEN` | [3492](https://judge.beecrowd.com/en/problems/view/3492), [2998](https://judge.beecrowd.com/en/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problems (100%)** |
-| 🌐 **Polyglot Implementations** | Same problem accepted in 7 different languages | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1853](https://judge.beecrowd.com/en/problems/view/1853), [2093](https://judge.beecrowd.com/en/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
+| Highlight | Techniques | Why it stands out | Problems | Solutions in Repository |
+|:---|:---|:---|:---|:---|
+| 🎮 **Automaton + Game Theory** | Aho-Corasick multi-pattern matching, Sprague-Grundy | Combines multi-pattern string matching with impartial game theory in a single accepted solution | [1853](https://judge.beecrowd.com/en/problems/view/1853) | [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/) — **7 languages** |
+| 🔁 **Suffix Automata** | Suffix automaton, substring counting | Linear-size automaton that counts every substring — one of the most advanced string structures | [1335](https://judge.beecrowd.com/en/problems/view/1335), [1377](https://judge.beecrowd.com/en/problems/view/1377), [1530](https://judge.beecrowd.com/en/problems/view/1530) | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/), [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/), [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
+| 🧂 **Rolling Hash** | Double hashing, substring search | Hash-based substring matching ported across 7 different languages | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1859](https://judge.beecrowd.com/en/problems/view/1859), [3180](https://judge.beecrowd.com/en/problems/view/3180) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) — **7 languages**, [`Strings/Nivel-10/1859/`](Strings/Nivel-10/1859/), [`Strings/Nivel-6/3180.py`](Strings/Nivel-6/3180.py) |
+| 📚 **Suffix Array & LCP** | Suffix array construction, LCP array | Linear-time suffix array + LCP construction for advanced string queries | [3080](https://judge.beecrowd.com/en/problems/view/3080) | [`Strings/Nivel-5/3080.cs`](Strings/Nivel-5/3080.cs) |
+| ⚡ **Z-Algorithm** | Linear-time pattern matching | Pattern matching in O(n) with no backtracking or hashing | [3083](https://judge.beecrowd.com/en/problems/view/3083) | [`Strings/Nivel-5/3083.cs`](Strings/Nivel-5/3083.cs) |
+| 🔄 **String Rotation** | Booth's algorithm, KMP | Booth's algorithm finds the lexicographically minimal rotation in linear time | [2975](https://judge.beecrowd.com/en/problems/view/2975), [3313](https://judge.beecrowd.com/en/problems/view/3313), [3275](https://judge.beecrowd.com/en/problems/view/3275) | [`Strings/Nivel-5/2975.cs`](Strings/Nivel-5/2975.cs), [`Strings/Nivel-4/3313.cs`](Strings/Nivel-4/3313.cs), [`Strings/Nivel-5/3275.cs`](Strings/Nivel-5/3275.cs) |
+| 🧮 **Dynamic Programming** | DP, memoization, bitmask DP | Bitmask DP and memoization, including a Paradigms-category problem | [1406](https://judge.beecrowd.com/en/problems/view/1406), [1237](https://judge.beecrowd.com/en/problems/view/1237), [1341](https://judge.beecrowd.com/en/problems/view/1341), [3042](https://judge.beecrowd.com/en/problems/view/3042) | [`Strings/Nivel-10/1406/`](Strings/Nivel-10/1406/) — **7 languages**, [`Strings/Nivel-6/1237.py`](Strings/Nivel-6/1237.py), [`Strings/Nivel-8/1341.py`](Strings/Nivel-8/1341.py), [`Paradigmas/Nivel-1/3042/`](Paradigmas/Nivel-1/3042/) |
+| 🗄️ **Advanced SQL** | Window functions, `JOIN`s, aggregates, `CASE WHEN` | Window functions and multi-join queries — the entire SQL catalog is solved | [3492](https://judge.beecrowd.com/en/problems/view/3492), [2998](https://judge.beecrowd.com/en/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problems (100%)** |
+| 🌐 **Polyglot Implementations** | Same problem accepted in 7 different languages | Identical logic accepted in 7 languages — evidence of transferable mastery | [1503](https://judge.beecrowd.com/en/problems/view/1503), [1853](https://judge.beecrowd.com/en/problems/view/1853), [2093](https://judge.beecrowd.com/en/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
 
 ---
 
