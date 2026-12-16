@@ -3,36 +3,31 @@
 **André Queiroz** · Estudante de Engenharia de Computação na **UTFPR** · [🇺🇸 English Version](README.md)
 
 > 🏆 **[Top 2 na UTFPR](https://judge.beecrowd.com/pt/users/university/utfpr)** — Ranking Institucional no Beecrowd (entre **4.031 estudantes**)  
-> 🌍 **#206 no Ranking Geral** · **4.416,5 pontos** · 🔗 [Ver Perfil Oficial no Beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411)
+> 🌍 **#174 no Ranking Geral** · **4.851,6 pontos** · 🔗 [Ver Perfil Oficial no Beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411)
 
-Portfólio técnico público com **866 soluções aceitas** em **546 problemas únicos** no [beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411) (antigo URI Online Judge), documentando minha progressão em programação competitiva, algoritmos, estruturas de dados e SQL — organizado por **Categoria**, **Nível de Dificuldade** e **Linguagem de Programação**.
+Portfólio técnico público com **924 soluções aceitas** em **553 problemas únicos** no [beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411) (antigo URI Online Judge), documentando minha progressão em programação competitiva, algoritmos, estruturas de dados e SQL — organizado por **Categoria**, **Nível de Dificuldade** e **Linguagem de Programação**.
 
 ---
 
 ## 🏆 Conquistas em Programação Competitiva
 
 [![UTFPR Ranking](https://img.shields.io/badge/UTFPR%20Ranking-Top%202%20%284.031%20estudantes%29-gold)](https://judge.beecrowd.com/pt/users/university/utfpr)
-[![Overall Ranking](https://img.shields.io/badge/Ranking%20Geral-%23206%20%284.416%2C5%20pts%29-blueviolet)](https://judge.beecrowd.com/pt/users/statistics/831411)
-![Accepted Submissions](https://img.shields.io/badge/Submiss%C3%B5es%20Aceitas-866-blue)
-![Solved Problems](https://img.shields.io/badge/Problemas%20Resolvidos-546%20de%202.443%20%2822%2C3%25%29-brightgreen)
-![Multi-Language](https://img.shields.io/badge/Multi--Linguagem-143%20problemas%20%C3%BAnicos-teal)
-![Languages and Tech](https://img.shields.io/badge/Linguagens%20e%20Tech-8%20%287%20langs%20%2B%20SQL%29-informational)
-![Identified Algorithmic & Technical Concepts](https://img.shields.io/badge/Conceitos%20Algor%C3%ADtmicos%20e%20T%C3%A9cnicos-49%20identificados-orange)
+[![Ranking Geral](https://img.shields.io/badge/Ranking%20Geral-%23174%20%284.851,6%20pts%29-blueviolet)](https://judge.beecrowd.com/pt/users/statistics/831411)
+![Problemas Resolvidos](https://img.shields.io/badge/Problemas%20Resolvidos-553%20de%202.443%20%2822,6%25%29-brightgreen)
+![Submissões Aceitas](https://img.shields.io/badge/Submissões%20Aceitas-924-blue)
+![Linguagens e Tech](https://img.shields.io/badge/Linguagens%20e%20Tech-8%20%287%20langs%20%2B%20SQL%29-informational)
 
-| Métrica | Conquista | Contexto / Referência |
+| Indicador-Chave | Resultado | Contexto e Evidência |
 |:---|:---|:---|
 | 🏆 **Ranking Institucional (UTFPR)** | **[Top 2](https://judge.beecrowd.com/pt/users/university/utfpr)** | Ranking da UTFPR no Beecrowd entre **4.031 estudantes** |
-| 🌍 **Ranking Geral da Plataforma** | **#206** | **4.416,5 pontos** ([Perfil Oficial no Beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411)) |
-| ✅ **Submissões Aceitas** | **866** | Soluções validadas pelo juiz online |
-| 🧩 **Problemas Únicos Resolvidos** | **546 de 2.443** | **22,3%** do catálogo do Beecrowd (na data de referência) |
-| 💻 **Linguagens e Tecnologias** | **8** | **7** linguagens de programação + **PostgreSQL (SQL)** |
-| 🔁 **Soluções Multi-Linguagem** | **143 problemas únicos** | **143** problemas únicos com soluções aceitas em pelo menos duas linguagens diferentes |
-| 🧠 **Conceitos Algorítmicos e Técnicos Identificados** | **49 tópicos** | Algoritmos, estruturas de dados, fundamentos de programação e recursos de SQL verificados no código |
+| 🌍 **Posição Geral na Plataforma** | **#174** | **4.851,6 pontos** ([Perfil Oficial no Beecrowd](https://judge.beecrowd.com/pt/users/statistics/831411)) |
+| 🔁 **Versatilidade Multi-Linguagem** | **193 problemas únicos** | **193** problemas únicos com soluções aceitas em pelo menos duas linguagens diferentes |
+| 🧠 **Amplitude Técnica** | **49 conceitos** | Algoritmos, estruturas de dados, fundamentos e recursos de SQL verificados no código |
 
-> *Métricas coletadas em **7 de dezembro de 2026** — rankings e totais do catálogo podem ter mudado desde então. Este arquivo é atualizado periodicamente.*
+> *Métricas coletadas em **16 de dezembro de 2026** — rankings e totais do catálogo podem ter mudado desde então. Este arquivo é atualizado periodicamente.*
 
 <p align="center">
-  <img src="assets/banner.png" alt="Beecrowd Solutions — Top 2 UTFPR, #206 no ranking geral, 866 submissões aceitas, 546 problemas resolvidos" width="100%">
+  <img src="assets/banner.png" alt="Beecrowd Solutions — Top 2 UTFPR, #174 no ranking geral, 924 submissões aceitas, 553 problemas resolvidos" width="100%">
 </p>
 
 ---
@@ -41,14 +36,15 @@ Portfólio técnico público com **866 soluções aceitas** em **546 problemas �
 
 | Procurando por... | Seção |
 |:---|:---|
-| 🏆 Rankings, pontos e estatísticas | [Conquistas em Programação Competitiva](#-conquistas-em-programação-competitiva) |
-| 💡 Implementações avançadas selecionadas | [Destaques Técnicos](#-destaques-técnicos) |
-| 🧠 Algoritmos, estruturas de dados e técnicas de SQL | [Índice de Conhecimentos Algorítmicos e Técnicos](#-índice-de-conhecimentos-algorítmicos-e-técnicos) |
-| 📊 Progresso por categoria | [Progresso por Categoria](#-progresso-por-categoria) |
-| 💻 Distribuição por linguagem | [Linguagens e Tecnologias Utilizadas](#-linguagens-e-tecnologias-utilizadas) |
-| 🎯 Distribuição por dificuldade | [Distribuição por Nível de Dificuldade](#-distribuição-por-nível-de-dificuldade) |
-| 📑 Todos os 546 problemas resolvidos | [Índice de Problemas Resolvidos](#-índice-de-problemas-resolvidos) |
+| 🏆 Rankings, pontos e conquistas | [Conquistas em Programação Competitiva](#-conquistas-em-programação-competitiva) |
+| ✨ Implementações avançadas selecionadas | [Destaques Técnicos](#-destaques-técnicos) |
+| 💻 Distribuição por linguagem e tecnologia | [Linguagens e Tecnologias Utilizadas](#-linguagens-e-tecnologias-utilizadas) |
+| 📊 Progresso nas 9 categorias do Beecrowd | [Progresso por Categoria](#-progresso-por-categoria) |
+| 🎯 Distribuição por dificuldade (Níveis 1–10) | [Distribuição por Nível de Dificuldade](#-distribuição-por-nível-de-dificuldade) |
 | 📁 Como o repositório é organizado | [Estrutura de Pastas](#-estrutura-de-pastas) |
+| 🧠 Inventário completo de algoritmos e SQL | [Índice de Conhecimentos Algorítmicos e Técnicos](#-índice-de-conhecimentos-algorítmicos-e-técnicos) |
+| 📑 Todos os 553 problemas resolvidos | [Índice de Problemas Resolvidos](#-índice-de-problemas-resolvidos) |
+| 📋 Metodologia, fontes e créditos | [Metodologia, Referências e Créditos](#-metodologia-referências-e-créditos) |
 
 ---
 
@@ -59,14 +55,14 @@ Uma seleção das implementações tecnicamente mais interessantes deste reposit
 | Destaque | Técnicas | Por que se destaca | Problemas | Soluções no Repositório |
 |:---|:---|:---|:---|:---|
 | 🎮 **Autômato + Teoria dos Jogos** | Aho-Corasick (padrões múltiplos), Sprague-Grundy | Combina busca de múltiplos padrões com teoria dos jogos em uma única solução aceita | [1853](https://judge.beecrowd.com/pt/problems/view/1853) | [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/) — **7 linguagens** |
-| 🔁 **Autômatos Suficientes (Suffix Automata)** | Suffix automaton, contagem de substrings | Autômato de tamanho linear que conta cada substring — uma das estruturas de strings mais avançadas | [1335](https://judge.beecrowd.com/pt/problems/view/1335), [1377](https://judge.beecrowd.com/pt/problems/view/1377), [1530](https://judge.beecrowd.com/pt/problems/view/1530) | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/), [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/), [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
-| 🧂 **Rolling Hash** | Double hashing, busca de substrings | Busca de substrings por hash portada para 7 linguagens diferentes | [1503](https://judge.beecrowd.com/pt/problems/view/1503), [1859](https://judge.beecrowd.com/pt/problems/view/1859), [3180](https://judge.beecrowd.com/pt/problems/view/3180) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) — **7 linguagens**, [`Strings/Nivel-10/1859/`](Strings/Nivel-10/1859/), [`Strings/Nivel-6/3180.py`](Strings/Nivel-6/3180.py) |
+| 🔁 **Suffix Automata** | Suffix automaton, contagem de substrings | Autômato de tamanho linear que conta cada substring — uma das estruturas de strings mais avançadas | [1335](https://judge.beecrowd.com/pt/problems/view/1335), [1377](https://judge.beecrowd.com/pt/problems/view/1377), [1530](https://judge.beecrowd.com/pt/problems/view/1530) | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/), [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/), [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
+| 🧂 **Rolling Hash** | Double hashing, busca de substrings | Busca de substrings por hash portada para múltiplas linguagens | [1503](https://judge.beecrowd.com/pt/problems/view/1503), [1859](https://judge.beecrowd.com/pt/problems/view/1859), [3180](https://judge.beecrowd.com/pt/problems/view/3180) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) — **7 linguagens**, [`Strings/Nivel-10/1859/`](Strings/Nivel-10/1859/), [`Strings/Nivel-6/3180/`](Strings/Nivel-6/3180/) |
 | 📚 **Suffix Array & LCP** | Construção de suffix array, array LCP | Construção de suffix array + LCP em tempo linear para consultas avançadas de strings | [3080](https://judge.beecrowd.com/pt/problems/view/3080) | [`Strings/Nivel-5/3080.cs`](Strings/Nivel-5/3080.cs) |
-| ⚡ **Z-Algorithm** | Busca de padrões em tempo linear | Busca de padrões em O(n) sem backtracking nem hashing | [3083](https://judge.beecrowd.com/pt/problems/view/3083) | [`Strings/Nivel-5/3083.cs`](Strings/Nivel-5/3083.cs) |
-| 🔄 **Rotação de Strings** | Algoritmo de Booth, KMP | O algoritmo de Booth encontra a rotação lexicograficamente mínima em tempo linear | [2975](https://judge.beecrowd.com/pt/problems/view/2975), [3313](https://judge.beecrowd.com/pt/problems/view/3313), [3275](https://judge.beecrowd.com/pt/problems/view/3275) | [`Strings/Nivel-5/2975.cs`](Strings/Nivel-5/2975.cs), [`Strings/Nivel-4/3313.cs`](Strings/Nivel-4/3313.cs), [`Strings/Nivel-5/3275.cs`](Strings/Nivel-5/3275.cs) |
-| 🧮 **Programação Dinâmica** | DP, memoização, bitmask DP | Bitmask DP e memoização, incluindo um problema da categoria Paradigmas | [1406](https://judge.beecrowd.com/pt/problems/view/1406), [1237](https://judge.beecrowd.com/pt/problems/view/1237), [1341](https://judge.beecrowd.com/pt/problems/view/1341), [3042](https://judge.beecrowd.com/pt/problems/view/3042) | [`Strings/Nivel-10/1406/`](Strings/Nivel-10/1406/) — **7 linguagens**, [`Strings/Nivel-6/1237.py`](Strings/Nivel-6/1237.py), [`Strings/Nivel-8/1341.py`](Strings/Nivel-8/1341.py), [`Paradigmas/Nivel-1/3042/`](Paradigmas/Nivel-1/3042/) |
+| ⚡ **Z-Algorithm** | Busca de padrões em tempo linear | Busca de padrões em O(n) sem backtracking nem hashing | [3083](https://judge.beecrowd.com/pt/problems/view/3083) | [`Strings/Nivel-5/3083/`](Strings/Nivel-5/3083/) |
+| 🔄 **Rotação de Strings** | Algoritmo de Booth, KMP | O algoritmo de Booth encontra a rotação lexicograficamente mínima em tempo linear | [2975](https://judge.beecrowd.com/pt/problems/view/2975), [3313](https://judge.beecrowd.com/pt/problems/view/3313), [3275](https://judge.beecrowd.com/pt/problems/view/3275) | [`Strings/Nivel-5/2975/`](Strings/Nivel-5/2975/), [`Strings/Nivel-4/3313.cs`](Strings/Nivel-4/3313.cs), [`Strings/Nivel-5/3275.cs`](Strings/Nivel-5/3275.cs) |
+| 🧮 **Programação Dinâmica** | DP, memoização, bitmask DP | Bitmask DP e memoização, incluindo um problema da categoria Paradigmas | [1406](https://judge.beecrowd.com/pt/problems/view/1406), [1237](https://judge.beecrowd.com/pt/problems/view/1237), [1341](https://judge.beecrowd.com/pt/problems/view/1341), [3042](https://judge.beecrowd.com/pt/problems/view/3042) | [`Strings/Nivel-10/1406/`](Strings/Nivel-10/1406/) — **7 linguagens**, [`Strings/Nivel-6/1237/`](Strings/Nivel-6/1237/), [`Strings/Nivel-8/1341/`](Strings/Nivel-8/1341/), [`Paradigmas/Nivel-1/3042/`](Paradigmas/Nivel-1/3042/) |
 | 🗄️ **SQL Avançado** | Window functions, `JOIN`s, agregações, `CASE WHEN` | Window functions e consultas com múltiplos joins — o catálogo SQL inteiro está resolvido | [3492](https://judge.beecrowd.com/pt/problems/view/3492), [2998](https://judge.beecrowd.com/pt/problems/view/2998) | [`SQL/Nivel-1/3492.sql`](SQL/Nivel-1/3492.sql), [`SQL/Nivel-6/2998.sql`](SQL/Nivel-6/2998.sql), [`SQL/`](SQL/) — **52/52 problemas (100%)** |
-| 🌐 **Implementações Poliglotas** | Mesmo problema aceito em 7 linguagens diferentes | Mesma lógica aceita em 7 linguagens — evidência de domínio transferível | [1503](https://judge.beecrowd.com/pt/problems/view/1503), [1853](https://judge.beecrowd.com/pt/problems/view/1853), [2093](https://judge.beecrowd.com/pt/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
+| 🌐 **Implementações Poliglotas** | Mesmo problema aceito em 7 linguagens diferentes | Mesma lógica aceita em C, C++, C#, Java, JS, TS e Python | [1503](https://judge.beecrowd.com/pt/problems/view/1503), [1853](https://judge.beecrowd.com/pt/problems/view/1853), [2093](https://judge.beecrowd.com/pt/problems/view/2093) | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/), [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/), [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
 
 <p align="center">
   <img src="assets/demo.gif" alt="Demo: navegando até a solução do problema 1853 — Aho-Corasick + Sprague-Grundy aceito em 7 linguagens" width="80%">
@@ -74,69 +70,153 @@ Uma seleção das implementações tecnicamente mais interessantes deste reposit
 
 ---
 
+## 💻 Linguagens e Tecnologias Utilizadas
+
+As soluções abrangem **8 tecnologias distintas** (**7 linguagens de programação** mais **PostgreSQL**), com **193 problemas únicos** resolvidos em pelo menos duas linguagens diferentes para comparar paradigmas, gerenciamento de memória e desempenho.
+
+| Tipo | Linguagem / Tecnologia | Submissões Aceitas | Participação (%) |
+|:---|:---|:---:|:---:|
+| Linguagem de Programação | **C** | 262 | 28.4% |
+| Linguagem de Programação | **C++** | 230 | 24.9% |
+| Linguagem de Programação | **Java** | 123 | 13.3% |
+| Linguagem de Programação | **JavaScript** | 88 | 9.5% |
+| Linguagem de Programação | **C#** | 84 | 9.1% |
+| Linguagem de Programação | **Python** | 71 | 7.7% |
+| Banco de Dados (RDBMS) | **PostgreSQL (SQL)** | 53 | 5.7% |
+| Linguagem de Programação | **TypeScript** | 13 | 1.4% |
+| **Total** | **8 tecnologias distintas** | **924** | **100.0%** |
+
+---
+
+## 📊 Progresso por Categoria
+
+[![SQL](https://img.shields.io/badge/SQL-52%20de%2052%20%28100%25%29-success)](SQL/)
+[![Iniciante](https://img.shields.io/badge/Iniciante-319%20de%20325%20%2898,2%25%29-brightgreen)](Iniciante/)
+[![Strings](https://img.shields.io/badge/Strings-139%20de%20156%20%2889,1%25%29-blue)](Strings/)
+[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-42%20de%20859%20%284,9%25%29-orange)](Ad-Hoc/)
+[![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20%280,5%25%29-yellow)](Paradigmas/)
+
+| Categoria | Resolvidos de Total | Progresso (%) |
+|:---|:---:|:---:|
+| [**Iniciante (Beginner)**](Iniciante/) | **319** de 325 | 98.2% |
+| [**Strings**](Strings/) | **139** de 156 | 89.1% |
+| [**SQL**](SQL/) | **52** de 52 | 100.0% 🏆 |
+| [**Ad-Hoc**](Ad-Hoc/) | **42** de 859 | 4.9% |
+| [**Paradigmas (Paradigms)**](Paradigmas/) | **1** de 221 | 0.5% |
+| Grafos | **0** de 283 | 0.0% |
+| Matemática | **0** de 278 | 0.0% |
+| Estruturas de Dados e Bibliotecas | **0** de 184 | 0.0% |
+| Geometria Computacional | **0** de 85 | 0.0% |
+| **Total** | **553 de 2.443** | **22.6%** |
+
+---
+
+## 🎯 Distribuição por Nível de Dificuldade
+
+| Nível | Problemas Únicos | % dos Problemas (553) | Submissões Aceitas | % das Submissões (924) |
+|:---:|:---:|:---:|:---:|:---:|
+| **Nível 1** | 181 | 32.7% | 233 | 25.2% |
+| **Nível 2** | 119 | 21.5% | 153 | 16.6% |
+| **Nível 3** | 78 | 14.1% | 127 | 13.7% |
+| **Nível 4** | 62 | 11.2% | 101 | 10.9% |
+| **Nível 5** | 46 | 8.3% | 84 | 9.1% |
+| **Nível 6** | 20 | 3.6% | 35 | 3.8% |
+| **Nível 7** | 15 | 2.7% | 48 | 5.2% |
+| **Nível 8** | 13 | 2.4% | 34 | 3.7% |
+| **Nível 9** | 12 | 2.2% | 59 | 6.4% |
+| **Nível 10** | 7 | 1.3% | 50 | 5.4% |
+| **Total** | **553** | **100.0%** | **924** | **100.0%** |
+
+---
+
+## 📁 Estrutura de Pastas
+
+As soluções seguem uma hierarquia consistente agrupada por **categoria**, **nível de dificuldade** e **ID do problema** (quando resolvido em múltiplas linguagens ou tentativas):
+
+```
+Beecrowd-Resolutions/
+├── <Categoria>/                     # Iniciante, Strings, SQL, Ad-Hoc, Paradigmas
+│   ├── Nivel-<1-10>/                # Subdivisão por nível de dificuldade do Beecrowd
+│   │   ├── <ID>/                    # Pasta criada quando resolvido em múltiplas linguagens/tentativas
+│   │   │   ├── <ID>.cpp
+│   │   │   ├── <ID>.py
+│   │   │   └── <ID>.java
+│   │   └── <ID>.<ext>               # Arquivo direto quando resolvido em uma única linguagem
+```
+
+Cada arquivo de código inclui um cabeçalho padronizado com metadados:
+```c
+/*
+ * Beecrowd | 1001 - Extremamente Básico
+ * Categoria: Iniciante | Nível 4 | Assunto: Sequencial
+ * Link: https://judge.beecrowd.com/pt/problems/view/1001
+ */
+```
+
+---
 
 ## 🧠 Índice de Conhecimentos Algorítmicos e Técnicos
 
-Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificados e verificados nas soluções aceitas** deste repositório (cruzando as tags oficiais de problemas do Beecrowd com inspeção direta do código-fonte para problemas marcados como *Unknown*).
+Inventário de **49 conceitos algorítmicos e técnicos** identificados e verificados nas soluções aceitas deste repositório (cruzando as tags oficiais do Beecrowd com inspeção direta do código-fonte para problemas originalmente marcados como *Desconhecido*).
 
-> *Nota: este índice documenta técnicas observadas nas soluções implementadas do repositório como evidência verificável de aplicação, e não como uma avaliação independente de domínio.*
+> *Nota: este índice documenta conceitos observados diretamente nas soluções implementadas do repositório como evidência verificável de aplicação, e não como uma avaliação independente de domínio.*
 
 ### 🧵 Algoritmos e Processamento de Strings
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
-| Manipulação e Análise de Strings | **144** | [`1024`](Strings/Nivel-5/1024.py), [`1120`](Strings/Nivel-5/1120.py), [`1168`](Strings/Nivel-3/1168.c), [`3508`](Strings/Nivel-2/3508.py), [`3532`](Strings/Nivel-2/3532.js) *(+139)* |
-| Trie (Árvore de Prefixos) | **6** | [`1284`](Strings/Nivel-6/1284.py), [`1313`](Strings/Nivel-9/1313/), [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166.py), [`3167`](Strings/Nivel-6/3167.py) *(+1)* |
-| Expressões Regulares (Regex) | **4** | [`1664`](Strings/Nivel-7/1664.py), [`2025`](Strings/Nivel-5/2025.py), [`2724`](Strings/Nivel-4/2724.java), [`2954`](Strings/Nivel-6/2954.py) |
-| Aho-Corasick (Busca de Múltiplos Padrões) | **3** | [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166.py), [`3167`](Strings/Nivel-6/3167.py) |
-| Rolling Hash (Double Hashing) | **3** | [`1503`](Strings/Nivel-10/1503/), [`1859`](Strings/Nivel-10/1859/), [`3180`](Strings/Nivel-6/3180.py) |
-| Autômato Suficiente (Suffix Automaton) | **3** | [`1335`](Strings/Nivel-10/1335/), [`1377`](Strings/Nivel-9/1377/), [`1530`](Strings/Nivel-9/1530/) |
-| Algoritmo de Booth (Rotação Lexicográfica) | **2** | [`2975`](Strings/Nivel-5/2975.cs), [`3313`](Strings/Nivel-4/3313.cs) |
-| KMP (Knuth-Morris-Pratt) | **2** | [`2975`](Strings/Nivel-5/2975.cs), [`3275`](Strings/Nivel-5/3275.cs) |
+| Manipulação e Análise de Strings | **145** | [`1024`](Strings/Nivel-5/1024/), [`1120`](Strings/Nivel-5/1120/), [`1168`](Strings/Nivel-3/1168.c), [`3508`](Strings/Nivel-2/3508.py), [`3532`](Strings/Nivel-2/3532.js) *(+140)* |
+| Trie (Árvore de Prefixos) | **6** | [`1284`](Strings/Nivel-6/1284/), [`1313`](Strings/Nivel-9/1313/), [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166/), [`3167`](Strings/Nivel-6/3167/) *(+1)* |
+| Expressões Regulares (Regex) | **4** | [`1664`](Strings/Nivel-7/1664/), [`2025`](Strings/Nivel-5/2025/), [`2724`](Strings/Nivel-4/2724.java), [`2954`](Strings/Nivel-6/2954/) |
+| Aho-Corasick (Busca de Múltiplos Padrões) | **3** | [`1853`](Strings/Nivel-10/1853/), [`3166`](Strings/Nivel-6/3166/), [`3167`](Strings/Nivel-6/3167/) |
+| Rolling Hash (Double Hashing) | **3** | [`1503`](Strings/Nivel-10/1503/), [`1859`](Strings/Nivel-10/1859/), [`3180`](Strings/Nivel-6/3180/) |
+| Suffix Automaton (Autômato de Sufixos) | **3** | [`1335`](Strings/Nivel-10/1335/), [`1377`](Strings/Nivel-9/1377/), [`1530`](Strings/Nivel-9/1530/) |
+| Algoritmo de Booth (Rotação Lexicográfica) | **2** | [`2975`](Strings/Nivel-5/2975/), [`3313`](Strings/Nivel-4/3313.cs) |
+| KMP (Knuth-Morris-Pratt) | **2** | [`2975`](Strings/Nivel-5/2975/), [`3275`](Strings/Nivel-5/3275.cs) |
 | Suffix Array e Array LCP | **1** | [`3080`](Strings/Nivel-5/3080.cs) |
-| Z-Algorithm | **1** | [`3083`](Strings/Nivel-5/3083.cs) |
+| Z-Algorithm | **1** | [`3083`](Strings/Nivel-5/3083/) |
 
 ### ⚡ Paradigmas, Ordenação e Busca
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
-| Ordenação (`Sort`, Counting Sort e Comparadores) | **24** | [`1284`](Strings/Nivel-6/1284.py), [`1335`](Strings/Nivel-10/1335/), [`1364`](Strings/Nivel-8/1364.py), [`3258`](Iniciante/Nivel-4/3258.java), [`3275`](Strings/Nivel-5/3275.cs) *(+19)* |
-| Programação Dinâmica (DP / Memoização) | **6** | [`1237`](Strings/Nivel-6/1237.py), [`1341`](Strings/Nivel-8/1341.py), [`1406`](Strings/Nivel-10/1406/), [`2785`](Iniciante/Nivel-4/2785.java), [`3042`](Paradigmas/Nivel-1/3042/) *(+1)* |
-| Algoritmos Gulosos (Greedy) | **6** | [`1222`](Strings/Nivel-6/1222.py), [`1519`](Strings/Nivel-6/1519.py), [`2187`](Ad-Hoc/Nivel-1/2187.cpp), [`3258`](Iniciante/Nivel-4/3258.java), [`3343`](Iniciante/Nivel-8/3343/) *(+1)* |
-| Simulação e Máquinas de Estado | **6** | [`1456`](Strings/Nivel-8/1456.py), [`1868`](Strings/Nivel-2/1868.cs), [`1973`](Iniciante/Nivel-7/1973/), [`3053`](Iniciante/Nivel-4/3053.java), [`3275`](Strings/Nivel-5/3275.cs) *(+1)* |
-| Busca Binária | **4** | [`1237`](Strings/Nivel-6/1237.py), [`1503`](Strings/Nivel-10/1503/), [`1586`](Strings/Nivel-8/1586.py), [`2635`](Strings/Nivel-4/2635.cs) |
-| Força Bruta / Busca Completa | **3** | [`1556`](Strings/Nivel-8/1556.py), [`1737`](Strings/Nivel-4/1737.cs), [`2974`](Strings/Nivel-5/2974.py) |
-| LCS (Maior Subsequência Comum) | **3** | [`1237`](Strings/Nivel-6/1237.py), [`1341`](Strings/Nivel-8/1341.py), [`2824`](Strings/Nivel-9/2824.py) |
-| Somas de Prefixo e Sufixo | **3** | [`1586`](Strings/Nivel-8/1586.py), [`2715`](Iniciante/Nivel-7/2715/), [`3089`](Iniciante/Nivel-7/3089/) |
+| Ordenação (`Sort`, `Counting Sort` e Comparadores) | **25** | [`1284`](Strings/Nivel-6/1284/), [`1335`](Strings/Nivel-10/1335/), [`1364`](Strings/Nivel-8/1364/), [`3258`](Iniciante/Nivel-4/3258.java), [`3275`](Strings/Nivel-5/3275.cs) *(+20)* |
+| Algoritmos Gulosos (Greedy) | **6** | [`1222`](Strings/Nivel-6/1222/), [`1519`](Strings/Nivel-6/1519/), [`2187`](Ad-Hoc/Nivel-1/2187.cpp), [`3258`](Iniciante/Nivel-4/3258.java), [`3343`](Iniciante/Nivel-8/3343/) *(+1)* |
+| Programação Dinâmica (DP / Memoização) | **6** | [`1237`](Strings/Nivel-6/1237/), [`1341`](Strings/Nivel-8/1341/), [`1406`](Strings/Nivel-10/1406/), [`2785`](Iniciante/Nivel-4/2785.java), [`3042`](Paradigmas/Nivel-1/3042/) *(+1)* |
+| Simulação e Máquinas de Estado | **6** | [`1456`](Strings/Nivel-8/1456/), [`1868`](Strings/Nivel-2/1868.cs), [`1973`](Iniciante/Nivel-7/1973/), [`3053`](Iniciante/Nivel-4/3053.java), [`3275`](Strings/Nivel-5/3275.cs) *(+1)* |
+| Busca Binária | **4** | [`1237`](Strings/Nivel-6/1237/), [`1503`](Strings/Nivel-10/1503/), [`1586`](Strings/Nivel-8/1586/), [`2635`](Strings/Nivel-4/2635.cs) |
+| Força Bruta / Busca Completa | **3** | [`1556`](Strings/Nivel-8/1556/), [`1737`](Strings/Nivel-4/1737.cs), [`2974`](Strings/Nivel-5/2974/) |
+| LCS (Maior Subsequência Comum) | **3** | [`1237`](Strings/Nivel-6/1237/), [`1341`](Strings/Nivel-8/1341/), [`2824`](Strings/Nivel-9/2824/) |
+| Somas de Prefixo e Sufixo | **3** | [`1586`](Strings/Nivel-8/1586/), [`2715`](Iniciante/Nivel-7/2715/), [`3089`](Iniciante/Nivel-7/3089/) |
 | Bubble Sort (Ordenação Manual por Trocas) | **2** | [`2534`](Iniciante/Nivel-2/2534/), [`2775`](Iniciante/Nivel-4/2775/) |
 | Teoria dos Jogos (Sprague-Grundy) | **1** | [`1853`](Strings/Nivel-10/1853/) |
 
 ### 🧱 Estruturas de Dados e Grafos
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
-| Matrizes e Grades 2D | **42** | [`1181`](Iniciante/Nivel-3/1181/), [`1182`](Iniciante/Nivel-2/1182.java), [`1183`](Iniciante/Nivel-4/1183.java), [`3167`](Strings/Nivel-6/3167.py), [`3347`](Strings/Nivel-3/3347.cs) *(+37)* |
-| Conjuntos / HashSets | **18** | [`1237`](Strings/Nivel-6/1237.py), [`1335`](Strings/Nivel-10/1335/), [`1386`](Strings/Nivel-10/1386/), [`2906`](Strings/Nivel-3/2906.cs), [`3180`](Strings/Nivel-6/3180.py) *(+13)* |
-| Arrays e Vetores | **17** | [`1172`](Iniciante/Nivel-1/1172/), [`1173`](Iniciante/Nivel-1/1173.c), [`1174`](Iniciante/Nivel-3/1174/), [`2783`](Iniciante/Nivel-2/2783.cpp), [`3089`](Iniciante/Nivel-7/3089/) *(+12)* |
-| Hash Maps / Dicionários (Contagem de Frequência) | **9** | [`1313`](Strings/Nivel-9/1313/), [`1377`](Strings/Nivel-9/1377/), [`1386`](Strings/Nivel-10/1386/), [`1859`](Strings/Nivel-10/1859/), [`3118`](Strings/Nivel-5/3118.cs) *(+4)* |
+| Matrizes e Grades 2D | **42** | [`1181`](Iniciante/Nivel-3/1181/), [`1182`](Iniciante/Nivel-2/1182.java), [`1183`](Iniciante/Nivel-4/1183.java), [`3167`](Strings/Nivel-6/3167/), [`3347`](Strings/Nivel-3/3347.cs) *(+37)* |
+| Conjuntos / HashSets | **27** | [`1237`](Strings/Nivel-6/1237/), [`1335`](Strings/Nivel-10/1335/), [`1386`](Strings/Nivel-10/1386/), [`3167`](Strings/Nivel-6/3167/), [`3180`](Strings/Nivel-6/3180/) *(+22)* |
+| Arrays e Vetores | **18** | [`1172`](Iniciante/Nivel-1/1172/), [`1173`](Iniciante/Nivel-1/1173.c), [`1174`](Iniciante/Nivel-3/1174/), [`2783`](Iniciante/Nivel-2/2783.cpp), [`3089`](Iniciante/Nivel-7/3089/) *(+13)* |
+| Hash Maps / Dicionários (Contagem de Frequência) | **16** | [`1313`](Strings/Nivel-9/1313/), [`1377`](Strings/Nivel-9/1377/), [`1386`](Strings/Nivel-10/1386/), [`3167`](Strings/Nivel-6/3167/), [`3180`](Strings/Nivel-6/3180/) *(+11)* |
 | Filas e Deques (Janela Deslizante) | **7** | [`1386`](Strings/Nivel-10/1386/), [`1853`](Strings/Nivel-10/1853/), [`3080`](Strings/Nivel-5/3080.cs), [`3250`](Iniciante/Nivel-1/3250.java), [`3252`](Iniciante/Nivel-1/3252.java) *(+2)* |
-| Pilhas (Stacks) | **5** | [`1284`](Strings/Nivel-6/1284.py), [`1313`](Strings/Nivel-9/1313/), [`1456`](Strings/Nivel-8/1456.py), [`2055`](Strings/Nivel-5/2055.py), [`3493`](Iniciante/Nivel-2/3493.c) |
+| Pilhas (Stacks) | **5** | [`1284`](Strings/Nivel-6/1284/), [`1313`](Strings/Nivel-9/1313/), [`1456`](Strings/Nivel-8/1456/), [`2055`](Strings/Nivel-5/2055/), [`3493`](Iniciante/Nivel-2/3493.c) |
 | BFS e Busca em Espaço de Estados | **3** | [`1386`](Strings/Nivel-10/1386/), [`1853`](Strings/Nivel-10/1853/), [`3250`](Iniciante/Nivel-1/3250.java) |
 
 ### 🧮 Matemática, Bitwise e Geometria
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
-| Geometria e Sistemas de Coordenadas | **7** | [`1015`](Iniciante/Nivel-1/1015/), [`1036`](Iniciante/Nivel-3/1036/), [`2203`](Iniciante/Nivel-4/2203/), [`2802`](Iniciante/Nivel-5/2802.cpp), [`2808`](Iniciante/Nivel-3/2808/) *(+2)* |
-| Bases Numéricas e Aritmética Modular | **6** | [`1848`](Iniciante/Nivel-3/1848/), [`1986`](Ad-Hoc/Nivel-1/1986.cpp), [`2336`](Strings/Nivel-7/2336.py), [`3142`](Iniciante/Nivel-1/3142.cpp), [`3508`](Strings/Nivel-2/3508.py) *(+1)* |
-| Bitmask e Operações Bitwise | **5** | [`1335`](Strings/Nivel-10/1335/), [`1341`](Strings/Nivel-8/1341.py), [`2093`](Strings/Nivel-10/2093/), [`2292`](Strings/Nivel-6/2292.py), [`2824`](Strings/Nivel-9/2824.py) |
+| Geometria e Sistemas de Coordenadas | **8** | [`1015`](Iniciante/Nivel-1/1015/), [`1036`](Iniciante/Nivel-3/1036/), [`2203`](Iniciante/Nivel-4/2203/), [`2802`](Iniciante/Nivel-5/2802.cpp), [`2808`](Iniciante/Nivel-3/2808/) *(+3)* |
+| Bases Numéricas e Aritmética Modular | **6** | [`1848`](Iniciante/Nivel-3/1848/), [`1986`](Ad-Hoc/Nivel-1/1986.cpp), [`2336`](Strings/Nivel-7/2336/), [`3142`](Iniciante/Nivel-1/3142.cpp), [`3508`](Strings/Nivel-2/3508.py) *(+1)* |
+| Bitmask e Operações Bitwise | **5** | [`1335`](Strings/Nivel-10/1335/), [`1341`](Strings/Nivel-8/1341/), [`2093`](Strings/Nivel-10/2093/), [`2292`](Strings/Nivel-6/2292/), [`2824`](Strings/Nivel-9/2824/) |
 | Números Primos e Teste de Primalidade | **3** | [`1165`](Iniciante/Nivel-2/1165.c), [`2709`](Iniciante/Nivel-9/2709/), [`3506`](Iniciante/Nivel-2/3506.java) |
-| GCD / Teoria dos Números | **2** | [`1664`](Strings/Nivel-7/1664.py), [`3348`](Iniciante/Nivel-3/3348.java) |
+| MDC / Teoria dos Números (GCD) | **2** | [`1664`](Strings/Nivel-7/1664/), [`3348`](Iniciante/Nivel-3/3348.java) |
 | Problema de Josephus | **1** | [`3348`](Iniciante/Nivel-3/3348.java) |
 
 ### 🗄️ Banco de Dados e SQL (`PostgreSQL`)
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
 | `JOIN`s (`INNER`, `LEFT`, `RIGHT`) | **30** | [`2605`](SQL/Nivel-4/2605.sql), [`2606`](SQL/Nivel-3/2606.sql), [`2609`](SQL/Nivel-6/2609.sql), [`3482`](SQL/Nivel-2/3482.sql), [`3492`](SQL/Nivel-1/3492.sql) *(+25)* |
 | Ordenação (`ORDER BY`) | **28** | [`2607`](SQL/Nivel-1/2607.sql), [`2616`](SQL/Nivel-5/2616.sql), [`2623`](SQL/Nivel-4/2623.sql), [`3492`](SQL/Nivel-1/3492.sql), [`3505`](SQL/Nivel-2/3505.sql) *(+23)* |
@@ -154,79 +234,18 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 
 ### 📘 Fundamentos de Programação
 
-| Algoritmo / Técnica / Tópico | Problemas | Exemplos no Repositório |
+| Algoritmo / Conceito Técnico | Problemas | Exemplos no Repositório |
 |:---|:---:|:---|
-| Laços e Acumuladores | **83** | [`1059`](Iniciante/Nivel-1/1059.c), [`1060`](Iniciante/Nivel-1/1060.c), [`1064`](Iniciante/Nivel-2/1064.c), [`3302`](Iniciante/Nivel-1/3302.cpp), [`3303`](Iniciante/Nivel-1/3303.cpp) *(+78)* |
-| Desvios Condicionais (`if / else / switch`) | **51** | [`1035`](Iniciante/Nivel-2/1035.c), [`1036`](Iniciante/Nivel-3/1036/), [`1037`](Iniciante/Nivel-3/1037/), [`3147`](Iniciante/Nivel-1/3147.cpp), [`3301`](Iniciante/Nivel-1/3301.cpp) *(+46)* |
-| Lógica Sequencial e Entrada/Saída Formatada | **36** | [`1000`](Iniciante/Nivel-5/1000/), [`1001`](Iniciante/Nivel-4/1001/), [`1002`](Iniciante/Nivel-4/1002/), [`3140`](Iniciante/Nivel-1/3140.cpp), [`3500`](Iniciante/Nivel-3/3500.cpp) *(+31)* |
+| Laços e Acumuladores | **86** | [`1059`](Iniciante/Nivel-1/1059.c), [`1060`](Iniciante/Nivel-1/1060.c), [`1064`](Iniciante/Nivel-2/1064.c), [`3302`](Iniciante/Nivel-1/3302.cpp), [`3303`](Iniciante/Nivel-1/3303.cpp) *(+81)* |
+| Desvios Condicionais (`if / else / switch`) | **53** | [`1035`](Iniciante/Nivel-2/1035.c), [`1036`](Iniciante/Nivel-3/1036/), [`1037`](Iniciante/Nivel-3/1037/), [`3147`](Iniciante/Nivel-1/3147.cpp), [`3301`](Iniciante/Nivel-1/3301.cpp) *(+48)* |
+| Lógica Sequencial e Entrada/Saída Formatada | **37** | [`1000`](Iniciante/Nivel-5/1000/), [`1001`](Iniciante/Nivel-4/1001/), [`1002`](Iniciante/Nivel-4/1002/), [`3140`](Iniciante/Nivel-1/3140.cpp), [`3500`](Iniciante/Nivel-3/3500.cpp) *(+32)* |
 
 ---
-
-
-## 📊 Progresso por Categoria
-
-[![SQL](https://img.shields.io/badge/SQL-52%20of%2052%20%28100%25%29-success)](SQL/)
-[![Beginner](https://img.shields.io/badge/Beginner-319%20of%20325%20%2898.2%25%29-brightgreen)](Iniciante/)
-[![Strings](https://img.shields.io/badge/Strings-139%20of%20156%20%2889.1%25%29-blue)](Strings/)
-[![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-35%20of%20859%20%284.1%25%29-orange)](Ad-Hoc/)
-[![Paradigms](https://img.shields.io/badge/Paradigms-1%20of%20221%20%280.5%25%29-yellow)](Paradigmas/)
-
-| Categoria | Resolvidos de Total | Progresso (%) |
-|:---|:---:|:---:|
-| [**Iniciante (Beginner)**](Iniciante/) | **319** de 325 | 98.2% |
-| [**Strings**](Strings/) | **139** de 156 | 89.1% |
-| [**SQL**](SQL/) | **52** de 52 | 100.0% 🏆 |
-| [**Ad-Hoc**](Ad-Hoc/) | **35** de 859 | 4.1% |
-| [**Paradigms (Paradigmas)**](Paradigmas/) | **1** de 221 | 0.5% |
-| Grafos | **0** de 283 | 0.0% |
-| Matemática | **0** de 278 | 0.0% |
-| Estruturas de Dados e Bibliotecas | **0** de 184 | 0.0% |
-| Geometria Computacional | **0** de 85 | 0.0% |
-| **Total** | **546 de 2.443** | **22.3%** |
-
----
-
-
-## 💻 Linguagens e Tecnologias Utilizadas
-
-| Tipo | Linguagem / Tecnologia | Submissões Aceitas | Participação (%) |
-|:---|:---|:---:|:---:|
-| Linguagem de Programação | **C** | 262 | 30.3% |
-| Linguagem de Programação | **C++** | 223 | 25.8% |
-| Linguagem de Programação | **Java** | 123 | 14.2% |
-| Linguagem de Programação | **C#** | 84 | 9.7% |
-| Linguagem de Programação | **Python** | 71 | 8.2% |
-| Banco de Dados (RDBMS) | **PostgreSQL (SQL)** | 53 | 6.1% |
-| Linguagem de Programação | **JavaScript** | 37 | 4.3% |
-| Linguagem de Programação | **TypeScript** | 13 | 1.5% |
-| **Total** | **8 tecnologias distintas** | **866** | **100.0%** |
-
----
-
-
-## 🎯 Distribuição por Nível de Dificuldade
-
-| Nível | Problemas Únicos | % dos Problemas (546) | Submissões Aceitas | % das Submissões (866) |
-|:---:|:---:|:---:|:---:|:---:|
-| **Nível 1** | 174 | 31.9% | 226 | 26.1% |
-| **Nível 2** | 119 | 21.8% | 153 | 17.7% |
-| **Nível 3** | 78 | 14.3% | 127 | 14.7% |
-| **Nível 4** | 62 | 11.4% | 101 | 11.7% |
-| **Nível 5** | 46 | 8.4% | 66 | 7.6% |
-| **Nível 6** | 20 | 3.7% | 23 | 2.7% |
-| **Nível 7** | 15 | 2.7% | 41 | 4.7% |
-| **Nível 8** | 13 | 2.4% | 23 | 2.7% |
-| **Nível 9** | 12 | 2.2% | 56 | 6.5% |
-| **Nível 10** | 7 | 1.3% | 50 | 5.8% |
-| **Total** | **546** | **100.0%** | **866** | **100.0%** |
-
----
-
 
 ## 📑 Índice de Problemas Resolvidos
 
 <details>
-<summary><b>Clique para expandir a tabela completa dos 546 problemas resolvidos</b></summary>
+<summary><b>Clique para expandir a tabela completa dos 553 problemas resolvidos</b></summary>
 
 <br>
 
@@ -254,7 +273,7 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1019](https://judge.beecrowd.com/pt/problems/view/1019) | Conversão de Tempo | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1019.c`](Iniciante/Nivel-1/1019.c) |
 | [1020](https://judge.beecrowd.com/pt/problems/view/1020) | Idade em Dias | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/1020.c`](Iniciante/Nivel-2/1020.c) |
 | [1021](https://judge.beecrowd.com/pt/problems/view/1021) | Notas e Moedas | Iniciante | Nível 6 | C, C++ | [`Iniciante/Nivel-6/1021/`](Iniciante/Nivel-6/1021/) |
-| [1024](https://judge.beecrowd.com/pt/problems/view/1024) | Criptografia | Strings | Nível 5 | Python | [`Strings/Nivel-5/1024.py`](Strings/Nivel-5/1024.py) |
+| [1024](https://judge.beecrowd.com/pt/problems/view/1024) | Criptografia | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/1024/`](Strings/Nivel-5/1024/) |
 | [1035](https://judge.beecrowd.com/pt/problems/view/1035) | Teste de Seleção 1 | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/1035.c`](Iniciante/Nivel-2/1035.c) |
 | [1036](https://judge.beecrowd.com/pt/problems/view/1036) | Fórmula de Bhaskara | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1036/`](Iniciante/Nivel-3/1036/) |
 | [1037](https://judge.beecrowd.com/pt/problems/view/1037) | Intervalo | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1037/`](Iniciante/Nivel-3/1037/) |
@@ -302,7 +321,7 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1116](https://judge.beecrowd.com/pt/problems/view/1116) | Dividindo X por Y | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1116.c`](Iniciante/Nivel-1/1116.c) |
 | [1117](https://judge.beecrowd.com/pt/problems/view/1117) | Validação de Nota | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1117.c`](Iniciante/Nivel-1/1117.c) |
 | [1118](https://judge.beecrowd.com/pt/problems/view/1118) | Várias Notas Com Validação | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1118/`](Iniciante/Nivel-3/1118/) |
-| [1120](https://judge.beecrowd.com/pt/problems/view/1120) | Revisão de Contrato | Strings | Nível 5 | Python | [`Strings/Nivel-5/1120.py`](Strings/Nivel-5/1120.py) |
+| [1120](https://judge.beecrowd.com/pt/problems/view/1120) | Revisão de Contrato | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/1120/`](Strings/Nivel-5/1120/) |
 | [1129](https://judge.beecrowd.com/pt/problems/view/1129) | Leitura Ótica | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1129.cpp`](Ad-Hoc/Nivel-1/1129.cpp) |
 | [1131](https://judge.beecrowd.com/pt/problems/view/1131) | Grenais | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1131.c`](Iniciante/Nivel-1/1131.c) |
 | [1132](https://judge.beecrowd.com/pt/problems/view/1132) | Múltiplos de 13 | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1132.c`](Iniciante/Nivel-1/1132.c) |
@@ -346,10 +365,10 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1188](https://judge.beecrowd.com/pt/problems/view/1188) | Área Inferior | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1188.c`](Iniciante/Nivel-1/1188.c) |
 | [1189](https://judge.beecrowd.com/pt/problems/view/1189) | Área Esquerda | Iniciante | Nível 2 | Java | [`Iniciante/Nivel-2/1189.java`](Iniciante/Nivel-2/1189.java) |
 | [1190](https://judge.beecrowd.com/pt/problems/view/1190) | Área Direita | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/1190.java`](Iniciante/Nivel-1/1190.java) |
-| [1222](https://judge.beecrowd.com/pt/problems/view/1222) | Concurso de Contos | Strings | Nível 6 | Python | [`Strings/Nivel-6/1222.py`](Strings/Nivel-6/1222.py) |
+| [1222](https://judge.beecrowd.com/pt/problems/view/1222) | Concurso de Contos | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/1222/`](Strings/Nivel-6/1222/) |
 | [1234](https://judge.beecrowd.com/pt/problems/view/1234) | Sentença Dançante | Strings | Nível 3 | C# | [`Strings/Nivel-3/1234.cs`](Strings/Nivel-3/1234.cs) |
-| [1235](https://judge.beecrowd.com/pt/problems/view/1235) | De Dentro para Fora | Strings | Nível 5 | Python | [`Strings/Nivel-5/1235.py`](Strings/Nivel-5/1235.py) |
-| [1237](https://judge.beecrowd.com/pt/problems/view/1237) | Comparação de Substring | Strings | Nível 6 | Python | [`Strings/Nivel-6/1237.py`](Strings/Nivel-6/1237.py) |
+| [1235](https://judge.beecrowd.com/pt/problems/view/1235) | De Dentro para Fora | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/1235/`](Strings/Nivel-5/1235/) |
+| [1237](https://judge.beecrowd.com/pt/problems/view/1237) | Comparação de Substring | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/1237/`](Strings/Nivel-6/1237/) |
 | [1238](https://judge.beecrowd.com/pt/problems/view/1238) | Combinador | Strings | Nível 3 | C# | [`Strings/Nivel-3/1238.cs`](Strings/Nivel-3/1238.cs) |
 | [1239](https://judge.beecrowd.com/pt/problems/view/1239) | Atalhos Bloggo | Strings | Nível 3 | C# | [`Strings/Nivel-3/1239.cs`](Strings/Nivel-3/1239.cs) |
 | [1241](https://judge.beecrowd.com/pt/problems/view/1241) | Encaixa ou Não II | Strings | Nível 2 | C# | [`Strings/Nivel-2/1241.cs`](Strings/Nivel-2/1241.cs) |
@@ -364,16 +383,16 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1272](https://judge.beecrowd.com/pt/problems/view/1272) | Mensagem Oculta | Strings | Nível 3 | C# | [`Strings/Nivel-3/1272.cs`](Strings/Nivel-3/1272.cs) |
 | [1273](https://judge.beecrowd.com/pt/problems/view/1273) | Justificador | Strings | Nível 3 | C# | [`Strings/Nivel-3/1273.cs`](Strings/Nivel-3/1273.cs) |
 | [1276](https://judge.beecrowd.com/pt/problems/view/1276) | Faixa de Letras | Strings | Nível 3 | C# | [`Strings/Nivel-3/1276.cs`](Strings/Nivel-3/1276.cs) |
-| [1277](https://judge.beecrowd.com/pt/problems/view/1277) | Pouca Frequência | Strings | Nível 6 | Python | [`Strings/Nivel-6/1277.py`](Strings/Nivel-6/1277.py) |
+| [1277](https://judge.beecrowd.com/pt/problems/view/1277) | Pouca Frequência | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/1277/`](Strings/Nivel-6/1277/) |
 | [1278](https://judge.beecrowd.com/pt/problems/view/1278) | Justificador II | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/1278.js`](Strings/Nivel-1/1278.js) |
-| [1284](https://judge.beecrowd.com/pt/problems/view/1284) | Digitando no Telefone Celular | Strings | Nível 6 | Python | [`Strings/Nivel-6/1284.py`](Strings/Nivel-6/1284.py) |
-| [1287](https://judge.beecrowd.com/pt/problems/view/1287) | Processador Amigável de Inteiros | Strings | Nível 8 | Python | [`Strings/Nivel-8/1287.py`](Strings/Nivel-8/1287.py) |
+| [1284](https://judge.beecrowd.com/pt/problems/view/1284) | Digitando no Telefone Celular | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/1284/`](Strings/Nivel-6/1284/) |
+| [1287](https://judge.beecrowd.com/pt/problems/view/1287) | Processador Amigável de Inteiros | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1287/`](Strings/Nivel-8/1287/) |
 | [1305](https://judge.beecrowd.com/pt/problems/view/1305) | Arredondamento por Valor de Corte | Strings | Nível 3 | C# | [`Strings/Nivel-3/1305.cs`](Strings/Nivel-3/1305.cs) |
 | [1313](https://judge.beecrowd.com/pt/problems/view/1313) | Dicionário Portuñol | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-9/1313/`](Strings/Nivel-9/1313/) |
 | [1332](https://judge.beecrowd.com/pt/problems/view/1332) | Um-Dois-Três | Strings | Nível 2 | C# | [`Strings/Nivel-2/1332.cs`](Strings/Nivel-2/1332.cs) |
 | [1335](https://judge.beecrowd.com/pt/problems/view/1335) | Recuperação de Arquivos | Strings | Nível 10 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-10/1335/`](Strings/Nivel-10/1335/) |
-| [1341](https://judge.beecrowd.com/pt/problems/view/1341) | Crianças em uma Grade | Strings | Nível 8 | Python | [`Strings/Nivel-8/1341.py`](Strings/Nivel-8/1341.py) |
-| [1364](https://judge.beecrowd.com/pt/problems/view/1364) | Emoticons :-) | Strings | Nível 8 | Python | [`Strings/Nivel-8/1364.py`](Strings/Nivel-8/1364.py) |
+| [1341](https://judge.beecrowd.com/pt/problems/view/1341) | Crianças em uma Grade | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1341/`](Strings/Nivel-8/1341/) |
+| [1364](https://judge.beecrowd.com/pt/problems/view/1364) | Emoticons :-) | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1364/`](Strings/Nivel-8/1364/) |
 | [1367](https://judge.beecrowd.com/pt/problems/view/1367) | Ajude! | Strings | Nível 3 | C# | [`Strings/Nivel-3/1367.cs`](Strings/Nivel-3/1367.cs) |
 | [1377](https://judge.beecrowd.com/pt/problems/view/1377) | Recuperador de Arquivos | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-9/1377/`](Strings/Nivel-9/1377/) |
 | [1379](https://judge.beecrowd.com/pt/problems/view/1379) | Problema com Mediana e Média | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1379.cpp`](Ad-Hoc/Nivel-1/1379.cpp) |
@@ -384,35 +403,35 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1428](https://judge.beecrowd.com/pt/problems/view/1428) | Procurando Nessy | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1428.cpp`](Ad-Hoc/Nivel-1/1428.cpp) |
 | [1435](https://judge.beecrowd.com/pt/problems/view/1435) | Matriz Quadrada I | Iniciante | Nível 2 | Java | [`Iniciante/Nivel-2/1435.java`](Iniciante/Nivel-2/1435.java) |
 | [1448](https://judge.beecrowd.com/pt/problems/view/1448) | Telefone Sem Fio | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python | [`Strings/Nivel-9/1448/`](Strings/Nivel-9/1448/) |
-| [1456](https://judge.beecrowd.com/pt/problems/view/1456) | Brainfuck | Strings | Nível 8 | Python | [`Strings/Nivel-8/1456.py`](Strings/Nivel-8/1456.py) |
+| [1456](https://judge.beecrowd.com/pt/problems/view/1456) | Brainfuck | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1456/`](Strings/Nivel-8/1456/) |
 | [1478](https://judge.beecrowd.com/pt/problems/view/1478) | Matriz Quadrada II | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/1478.java`](Iniciante/Nivel-1/1478.java) |
 | [1503](https://judge.beecrowd.com/pt/problems/view/1503) | Maior Palíndromo Comum Você Deve Encontrar | Strings | Nível 10 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-10/1503/`](Strings/Nivel-10/1503/) |
 | [1515](https://judge.beecrowd.com/pt/problems/view/1515) | Hello Galaxy | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1515.cpp`](Ad-Hoc/Nivel-1/1515.cpp) |
 | [1516](https://judge.beecrowd.com/pt/problems/view/1516) | Imagem | Strings | Nível 3 | C# | [`Strings/Nivel-3/1516.cs`](Strings/Nivel-3/1516.cs) |
-| [1519](https://judge.beecrowd.com/pt/problems/view/1519) | Abreviações | Strings | Nível 6 | Python | [`Strings/Nivel-6/1519.py`](Strings/Nivel-6/1519.py) |
+| [1519](https://judge.beecrowd.com/pt/problems/view/1519) | Abreviações | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/1519/`](Strings/Nivel-6/1519/) |
 | [1530](https://judge.beecrowd.com/pt/problems/view/1530) | Quantas Substrings? | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-9/1530/`](Strings/Nivel-9/1530/) |
 | [1534](https://judge.beecrowd.com/pt/problems/view/1534) | Matriz 123 | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/1534.java`](Iniciante/Nivel-1/1534.java) |
 | [1541](https://judge.beecrowd.com/pt/problems/view/1541) | Construindo Casas | Iniciante | Nível 2 | Java | [`Iniciante/Nivel-2/1541.java`](Iniciante/Nivel-2/1541.java) |
 | [1546](https://judge.beecrowd.com/pt/problems/view/1546) | Feedback | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1546.cpp`](Ad-Hoc/Nivel-1/1546.cpp) |
 | [1551](https://judge.beecrowd.com/pt/problems/view/1551) | Frase Completa | Strings | Nível 4 | C# | [`Strings/Nivel-4/1551.cs`](Strings/Nivel-4/1551.cs) |
-| [1556](https://judge.beecrowd.com/pt/problems/view/1556) | Removendo Letras | Strings | Nível 8 | Python | [`Strings/Nivel-8/1556.py`](Strings/Nivel-8/1556.py) |
+| [1556](https://judge.beecrowd.com/pt/problems/view/1556) | Removendo Letras | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1556/`](Strings/Nivel-8/1556/) |
 | [1557](https://judge.beecrowd.com/pt/problems/view/1557) | Matriz Quadrada III | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/1557.java`](Iniciante/Nivel-1/1557.java) |
 | [1564](https://judge.beecrowd.com/pt/problems/view/1564) | Vai Ter Copa? | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/1564.c`](Iniciante/Nivel-2/1564.c) |
 | [1573](https://judge.beecrowd.com/pt/problems/view/1573) | Fábrica de Chocolate | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1573.cpp`](Ad-Hoc/Nivel-1/1573.cpp) |
 | [1581](https://judge.beecrowd.com/pt/problems/view/1581) | Conversa Internacional | Strings | Nível 2 | C# | [`Strings/Nivel-2/1581.cs`](Strings/Nivel-2/1581.cs) |
-| [1586](https://judge.beecrowd.com/pt/problems/view/1586) | Cabo de Guerra | Strings | Nível 8 | Python | [`Strings/Nivel-8/1586.py`](Strings/Nivel-8/1586.py) |
+| [1586](https://judge.beecrowd.com/pt/problems/view/1586) | Cabo de Guerra | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1586/`](Strings/Nivel-8/1586/) |
 | [1589](https://judge.beecrowd.com/pt/problems/view/1589) | Bob Conduite | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1589.c`](Iniciante/Nivel-1/1589.c) |
 | [1607](https://judge.beecrowd.com/pt/problems/view/1607) | Avance as Letras | Strings | Nível 2 | C# | [`Strings/Nivel-2/1607.cs`](Strings/Nivel-2/1607.cs) |
 | [1629](https://judge.beecrowd.com/pt/problems/view/1629) | DescompactaFACE | Strings | Nível 3 | C# | [`Strings/Nivel-3/1629.cs`](Strings/Nivel-3/1629.cs) |
 | [1632](https://judge.beecrowd.com/pt/problems/view/1632) | Variações | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/1632.js`](Strings/Nivel-1/1632.js) |
-| [1664](https://judge.beecrowd.com/pt/problems/view/1664) | Bullshit Bingo | Strings | Nível 7 | Python | [`Strings/Nivel-7/1664.py`](Strings/Nivel-7/1664.py) |
+| [1664](https://judge.beecrowd.com/pt/problems/view/1664) | Bullshit Bingo | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/1664/`](Strings/Nivel-7/1664/) |
 | [1667](https://judge.beecrowd.com/pt/problems/view/1667) | HTML | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-9/1667/`](Strings/Nivel-9/1667/) |
-| [1726](https://judge.beecrowd.com/pt/problems/view/1726) | Amigos | Strings | Nível 7 | Python | [`Strings/Nivel-7/1726.py`](Strings/Nivel-7/1726.py) |
+| [1726](https://judge.beecrowd.com/pt/problems/view/1726) | Amigos | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/1726/`](Strings/Nivel-7/1726/) |
 | [1737](https://judge.beecrowd.com/pt/problems/view/1737) | Etaoin Shrdlu | Strings | Nível 4 | C# | [`Strings/Nivel-4/1737.cs`](Strings/Nivel-4/1737.cs) |
 | [1743](https://judge.beecrowd.com/pt/problems/view/1743) | Máquina de Verificação Automatizada | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1743.cpp`](Ad-Hoc/Nivel-1/1743.cpp) |
 | [1759](https://judge.beecrowd.com/pt/problems/view/1759) | Ho Ho Ho | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1759.c`](Iniciante/Nivel-1/1759.c) |
 | [1768](https://judge.beecrowd.com/pt/problems/view/1768) | Árvore de Natal | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/1768.js`](Strings/Nivel-1/1768.js) |
-| [1781](https://judge.beecrowd.com/pt/problems/view/1781) | Guga e a String | Strings | Nível 8 | Python | [`Strings/Nivel-8/1781.py`](Strings/Nivel-8/1781.py) |
+| [1781](https://judge.beecrowd.com/pt/problems/view/1781) | Guga e a String | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1781/`](Strings/Nivel-8/1781/) |
 | [1789](https://judge.beecrowd.com/pt/problems/view/1789) | A Corrida de Lesmas | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1789/`](Iniciante/Nivel-3/1789/) |
 | [1793](https://judge.beecrowd.com/pt/problems/view/1793) | Escada Rolante | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1793.cpp`](Ad-Hoc/Nivel-1/1793.cpp) |
 | [1794](https://judge.beecrowd.com/pt/problems/view/1794) | Lavanderia | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/1794.cpp`](Ad-Hoc/Nivel-1/1794.cpp) |
@@ -420,7 +439,7 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1827](https://judge.beecrowd.com/pt/problems/view/1827) | Matriz Quadrada IV | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/1827.java`](Iniciante/Nivel-1/1827.java) |
 | [1828](https://judge.beecrowd.com/pt/problems/view/1828) | Bazinga! | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/1828/`](Iniciante/Nivel-4/1828/) |
 | [1837](https://judge.beecrowd.com/pt/problems/view/1837) | Prefácio | Iniciante | Nível 7 | C, C#, C++, Java, JavaScript, Python | [`Iniciante/Nivel-7/1837/`](Iniciante/Nivel-7/1837/) |
-| [1846](https://judge.beecrowd.com/pt/problems/view/1846) | Numero Para Nome | Strings | Nível 8 | Python | [`Strings/Nivel-8/1846.py`](Strings/Nivel-8/1846.py) |
+| [1846](https://judge.beecrowd.com/pt/problems/view/1846) | Numero Para Nome | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/1846/`](Strings/Nivel-8/1846/) |
 | [1847](https://judge.beecrowd.com/pt/problems/view/1847) | Bem-vindos e Bem-vindas ao Inverno! | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/1847/`](Iniciante/Nivel-4/1847/) |
 | [1848](https://judge.beecrowd.com/pt/problems/view/1848) | Corvo Contador | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1848/`](Iniciante/Nivel-3/1848/) |
 | [1853](https://judge.beecrowd.com/pt/problems/view/1853) | O Jogo da Confiança de Daenerys | Strings | Nível 10 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-10/1853/`](Strings/Nivel-10/1853/) |
@@ -432,7 +451,7 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [1868](https://judge.beecrowd.com/pt/problems/view/1868) | Espiral Quadrada | Strings | Nível 2 | C# | [`Strings/Nivel-2/1868.cs`](Strings/Nivel-2/1868.cs) |
 | [1871](https://judge.beecrowd.com/pt/problems/view/1871) | Zero vale Zero | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/1871.js`](Strings/Nivel-1/1871.js) |
 | [1873](https://judge.beecrowd.com/pt/problems/view/1873) | Pedra-papel-tesoura-lagarto-Spock | Strings | Nível 2 | C# | [`Strings/Nivel-2/1873.cs`](Strings/Nivel-2/1873.cs) |
-| [1898](https://judge.beecrowd.com/pt/problems/view/1898) | Soma de Propina | Strings | Nível 9 | C, C#, C++, Java, Python | [`Strings/Nivel-9/1898/`](Strings/Nivel-9/1898/) |
+| [1898](https://judge.beecrowd.com/pt/problems/view/1898) | Soma de Propina | Strings | Nível 9 | C, C#, C++, Java, JavaScript, Python | [`Strings/Nivel-9/1898/`](Strings/Nivel-9/1898/) |
 | [1914](https://judge.beecrowd.com/pt/problems/view/1914) | De Quem é a Vez? | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/1914.c`](Iniciante/Nivel-2/1914.c) |
 | [1924](https://judge.beecrowd.com/pt/problems/view/1924) | Vitória e a Indecisão | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/1924.c`](Iniciante/Nivel-1/1924.c) |
 | [1929](https://judge.beecrowd.com/pt/problems/view/1929) | Triângulo | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/1929/`](Iniciante/Nivel-3/1929/) |
@@ -455,25 +474,25 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2003](https://judge.beecrowd.com/pt/problems/view/2003) | Domingo de Manhã | Iniciante | Nível 2 | C++ | [`Iniciante/Nivel-2/2003.cpp`](Iniciante/Nivel-2/2003.cpp) |
 | [2006](https://judge.beecrowd.com/pt/problems/view/2006) | Identificando o Chá | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/2006.c`](Iniciante/Nivel-1/2006.c) |
 | [2023](https://judge.beecrowd.com/pt/problems/view/2023) | A Última Criança Boa | Strings | Nível 4 | C# | [`Strings/Nivel-4/2023.cs`](Strings/Nivel-4/2023.cs) |
-| [2025](https://judge.beecrowd.com/pt/problems/view/2025) | Joulupukki | Strings | Nível 5 | Python | [`Strings/Nivel-5/2025.py`](Strings/Nivel-5/2025.py) |
+| [2025](https://judge.beecrowd.com/pt/problems/view/2025) | Joulupukki | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2025/`](Strings/Nivel-5/2025/) |
 | [2028](https://judge.beecrowd.com/pt/problems/view/2028) | Sequência de Sequência | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/2028/`](Iniciante/Nivel-5/2028/) |
 | [2029](https://judge.beecrowd.com/pt/problems/view/2029) | Reservatório de Mel | Iniciante | Nível 1 | C, C++ | [`Iniciante/Nivel-1/2029/`](Iniciante/Nivel-1/2029/) |
 | [2031](https://judge.beecrowd.com/pt/problems/view/2031) | Pedra, Papel, Ataque Aéreo | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/2031.c`](Iniciante/Nivel-2/2031.c) |
-| [2035](https://judge.beecrowd.com/pt/problems/view/2035) | Projetando Camisetas | Strings | Nível 8 | Python | [`Strings/Nivel-8/2035.py`](Strings/Nivel-8/2035.py) |
+| [2035](https://judge.beecrowd.com/pt/problems/view/2035) | Projetando Camisetas | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/2035/`](Strings/Nivel-8/2035/) |
 | [2049](https://judge.beecrowd.com/pt/problems/view/2049) | Números de Ahmoc | Strings | Nível 4 | C# | [`Strings/Nivel-4/2049.cs`](Strings/Nivel-4/2049.cs) |
-| [2055](https://judge.beecrowd.com/pt/problems/view/2055) | Lisp é Melhor que Java, C e C++ | Strings | Nível 5 | Python | [`Strings/Nivel-5/2055.py`](Strings/Nivel-5/2055.py) |
+| [2055](https://judge.beecrowd.com/pt/problems/view/2055) | Lisp é Melhor que Java, C e C++ | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2055/`](Strings/Nivel-5/2055/) |
 | [2057](https://judge.beecrowd.com/pt/problems/view/2057) | Fuso Horário | Iniciante | Nível 2 | C | [`Iniciante/Nivel-2/2057.c`](Iniciante/Nivel-2/2057.c) |
 | [2058](https://judge.beecrowd.com/pt/problems/view/2058) | Triângulos e Polígonos Regulares | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2058.cpp`](Ad-Hoc/Nivel-1/2058.cpp) |
 | [2059](https://judge.beecrowd.com/pt/problems/view/2059) | Ímpar, Par ou Roubo | Iniciante | Nível 2 | C++ | [`Iniciante/Nivel-2/2059.cpp`](Iniciante/Nivel-2/2059.cpp) |
 | [2060](https://judge.beecrowd.com/pt/problems/view/2060) | Desafio de Bino | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/2060.c`](Iniciante/Nivel-1/2060.c) |
 | [2061](https://judge.beecrowd.com/pt/problems/view/2061) | As Abas de Péricles | Iniciante | Nível 1 | C, C++ | [`Iniciante/Nivel-1/2061/`](Iniciante/Nivel-1/2061/) |
 | [2062](https://judge.beecrowd.com/pt/problems/view/2062) | OBI URI | Strings | Nível 4 | C# | [`Strings/Nivel-4/2062.cs`](Strings/Nivel-4/2062.cs) |
-| [2087](https://judge.beecrowd.com/pt/problems/view/2087) | Conjuntos Bons e Ruins | Strings | Nível 8 | Python | [`Strings/Nivel-8/2087.py`](Strings/Nivel-8/2087.py) |
+| [2087](https://judge.beecrowd.com/pt/problems/view/2087) | Conjuntos Bons e Ruins | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/2087/`](Strings/Nivel-8/2087/) |
 | [2093](https://judge.beecrowd.com/pt/problems/view/2093) | Fuja para Escapar | Strings | Nível 10 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Strings/Nivel-10/2093/`](Strings/Nivel-10/2093/) |
-| [2097](https://judge.beecrowd.com/pt/problems/view/2097) | Nome para Número | Strings | Nível 7 | Python | [`Strings/Nivel-7/2097.py`](Strings/Nivel-7/2097.py) |
+| [2097](https://judge.beecrowd.com/pt/problems/view/2097) | Nome para Número | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/2097/`](Strings/Nivel-7/2097/) |
 | [2108](https://judge.beecrowd.com/pt/problems/view/2108) | Contando Caracters | Strings | Nível 4 | C# | [`Strings/Nivel-4/2108.cs`](Strings/Nivel-4/2108.cs) |
 | [2126](https://judge.beecrowd.com/pt/problems/view/2126) | Procurando Subsequências | Iniciante | Nível 2 | C, C++ | [`Iniciante/Nivel-2/2126/`](Iniciante/Nivel-2/2126/) |
-| [2132](https://judge.beecrowd.com/pt/problems/view/2132) | Não é Mais Um Joguinho Canadense! | Strings | Nível 5 | Python | [`Strings/Nivel-5/2132.py`](Strings/Nivel-5/2132.py) |
+| [2132](https://judge.beecrowd.com/pt/problems/view/2132) | Não é Mais Um Joguinho Canadense! | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2132/`](Strings/Nivel-5/2132/) |
 | [2137](https://judge.beecrowd.com/pt/problems/view/2137) | A Biblioteca do Senhor Severino | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/2137.js`](Strings/Nivel-1/2137.js) |
 | [2139](https://judge.beecrowd.com/pt/problems/view/2139) | Natal de Pedrinho | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2139/`](Iniciante/Nivel-2/2139/) |
 | [2140](https://judge.beecrowd.com/pt/problems/view/2140) | Duas Notas | Iniciante | Nível 2 | C++ | [`Iniciante/Nivel-2/2140.cpp`](Iniciante/Nivel-2/2140.cpp) |
@@ -504,15 +523,15 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2234](https://judge.beecrowd.com/pt/problems/view/2234) | Cachorros-Quentes | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/2234.c`](Iniciante/Nivel-1/2234.c) |
 | [2235](https://judge.beecrowd.com/pt/problems/view/2235) | Andando no Tempo | Iniciante | Nível 1 | C, C++, Java | [`Iniciante/Nivel-1/2235/`](Iniciante/Nivel-1/2235/) |
 | [2242](https://judge.beecrowd.com/pt/problems/view/2242) | Huaauhahhuahau | Strings | Nível 2 | C# | [`Strings/Nivel-2/2242.cs`](Strings/Nivel-2/2242.cs) |
-| [2253](https://judge.beecrowd.com/pt/problems/view/2253) | Validador de Senhas | Strings | Nível 5 | Python | [`Strings/Nivel-5/2253.py`](Strings/Nivel-5/2253.py) |
-| [2292](https://judge.beecrowd.com/pt/problems/view/2292) | Painel LED | Strings | Nível 6 | Python | [`Strings/Nivel-6/2292.py`](Strings/Nivel-6/2292.py) |
+| [2253](https://judge.beecrowd.com/pt/problems/view/2253) | Validador de Senhas | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2253/`](Strings/Nivel-5/2253/) |
+| [2292](https://judge.beecrowd.com/pt/problems/view/2292) | Painel LED | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/2292/`](Strings/Nivel-6/2292/) |
 | [2310](https://judge.beecrowd.com/pt/problems/view/2310) | Voleibol | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2310/`](Iniciante/Nivel-2/2310/) |
 | [2311](https://judge.beecrowd.com/pt/problems/view/2311) | Saltos Ornamentais | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2311/`](Iniciante/Nivel-2/2311/) |
 | [2313](https://judge.beecrowd.com/pt/problems/view/2313) | Qual Triângulo | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2313/`](Iniciante/Nivel-3/2313/) |
-| [2314](https://judge.beecrowd.com/pt/problems/view/2314) | Indentador | Strings | Nível 7 | Python | [`Strings/Nivel-7/2314.py`](Strings/Nivel-7/2314.py) |
+| [2314](https://judge.beecrowd.com/pt/problems/view/2314) | Indentador | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/2314/`](Strings/Nivel-7/2314/) |
 | [2328](https://judge.beecrowd.com/pt/problems/view/2328) | Chocolate | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2328.cpp`](Ad-Hoc/Nivel-1/2328.cpp) |
 | [2334](https://judge.beecrowd.com/pt/problems/view/2334) | Patinhos | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2334/`](Iniciante/Nivel-3/2334/) |
-| [2336](https://judge.beecrowd.com/pt/problems/view/2336) | ABC | Strings | Nível 7 | Python | [`Strings/Nivel-7/2336.py`](Strings/Nivel-7/2336.py) |
+| [2336](https://judge.beecrowd.com/pt/problems/view/2336) | ABC | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/2336/`](Strings/Nivel-7/2336/) |
 | [2339](https://judge.beecrowd.com/pt/problems/view/2339) | Aviões de Papel | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2339.cpp`](Ad-Hoc/Nivel-1/2339.cpp) |
 | [2342](https://judge.beecrowd.com/pt/problems/view/2342) | Overflow | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2342.cpp`](Ad-Hoc/Nivel-1/2342.cpp) |
 | [2344](https://judge.beecrowd.com/pt/problems/view/2344) | Notas da Prova | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/2344.c`](Iniciante/Nivel-1/2344.c) |
@@ -521,29 +540,34 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2373](https://judge.beecrowd.com/pt/problems/view/2373) | Garçom | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2373.cpp`](Ad-Hoc/Nivel-1/2373.cpp) |
 | [2374](https://judge.beecrowd.com/pt/problems/view/2374) | Pneu | Ad-Hoc | Nível 1 | C | [`Ad-Hoc/Nivel-1/2374.c`](Ad-Hoc/Nivel-1/2374.c) |
 | [2375](https://judge.beecrowd.com/pt/problems/view/2375) | Sedex | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2375.cpp`](Ad-Hoc/Nivel-1/2375.cpp) |
+| [2377](https://judge.beecrowd.com/pt/problems/view/2377) | Pedágio | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2377.cpp`](Ad-Hoc/Nivel-1/2377.cpp) |
 | [2381](https://judge.beecrowd.com/pt/problems/view/2381) | Lista de Chamada | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2381.cpp`](Ad-Hoc/Nivel-1/2381.cpp) |
 | [2408](https://judge.beecrowd.com/pt/problems/view/2408) | Vice-Campeão | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2408.cpp`](Ad-Hoc/Nivel-1/2408.cpp) |
 | [2413](https://judge.beecrowd.com/pt/problems/view/2413) | Busca na Internet | Ad-Hoc | Nível 1 | C | [`Ad-Hoc/Nivel-1/2413.c`](Ad-Hoc/Nivel-1/2413.c) |
 | [2414](https://judge.beecrowd.com/pt/problems/view/2414) | Desafio do Maior Número | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2414.cpp`](Ad-Hoc/Nivel-1/2414.cpp) |
 | [2416](https://judge.beecrowd.com/pt/problems/view/2416) | Corrida | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2416.cpp`](Ad-Hoc/Nivel-1/2416.cpp) |
+| [2424](https://judge.beecrowd.com/pt/problems/view/2424) | Tira-teima | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2424.cpp`](Ad-Hoc/Nivel-1/2424.cpp) |
+| [2434](https://judge.beecrowd.com/pt/problems/view/2434) | Saldo do Vovô | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2434.cpp`](Ad-Hoc/Nivel-1/2434.cpp) |
+| [2455](https://judge.beecrowd.com/pt/problems/view/2455) | Gangorra | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2455.cpp`](Ad-Hoc/Nivel-1/2455.cpp) |
+| [2479](https://judge.beecrowd.com/pt/problems/view/2479) | Ordenando a Lista de Crianças do Papai Noel | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2479.cpp`](Ad-Hoc/Nivel-1/2479.cpp) |
 | [2483](https://judge.beecrowd.com/pt/problems/view/2483) | Feliz Nataaal! | Iniciante | Nível 1 | C | [`Iniciante/Nivel-1/2483.c`](Iniciante/Nivel-1/2483.c) |
 | [2484](https://judge.beecrowd.com/pt/problems/view/2484) | Abracadabra | Strings | Nível 4 | C# | [`Strings/Nivel-4/2484.cs`](Strings/Nivel-4/2484.cs) |
 | [2486](https://judge.beecrowd.com/pt/problems/view/2486) | C Mais ou Menos? | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2486/`](Iniciante/Nivel-3/2486/) |
 | [2493](https://judge.beecrowd.com/pt/problems/view/2493) | Jogo do Operador | Iniciante | Nível 6 | C++ | [`Iniciante/Nivel-6/2493/`](Iniciante/Nivel-6/2493/) |
-| [2502](https://judge.beecrowd.com/pt/problems/view/2502) | Decifrando a Carta Criptografada | Strings | Nível 5 | Python | [`Strings/Nivel-5/2502.py`](Strings/Nivel-5/2502.py) |
-| [2509](https://judge.beecrowd.com/pt/problems/view/2509) | Editor Latex | Strings | Nível 5 | Python | [`Strings/Nivel-5/2509.py`](Strings/Nivel-5/2509.py) |
+| [2502](https://judge.beecrowd.com/pt/problems/view/2502) | Decifrando a Carta Criptografada | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2502/`](Strings/Nivel-5/2502/) |
+| [2509](https://judge.beecrowd.com/pt/problems/view/2509) | Editor Latex | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2509/`](Strings/Nivel-5/2509/) |
 | [2510](https://judge.beecrowd.com/pt/problems/view/2510) | Batmain | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2510/`](Iniciante/Nivel-2/2510/) |
 | [2520](https://judge.beecrowd.com/pt/problems/view/2520) | O Último Analógimôn | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/2520/`](Iniciante/Nivel-5/2520/) |
 | [2523](https://judge.beecrowd.com/pt/problems/view/2523) | A Mensagem de Will | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2523/`](Iniciante/Nivel-2/2523/) |
 | [2533](https://judge.beecrowd.com/pt/problems/view/2533) | Estágio | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2533/`](Iniciante/Nivel-3/2533/) |
 | [2534](https://judge.beecrowd.com/pt/problems/view/2534) | Exame Geral | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2534/`](Iniciante/Nivel-2/2534/) |
-| [2535](https://judge.beecrowd.com/pt/problems/view/2535) | Feira de Adoção | Strings | Nível 6 | Python | [`Strings/Nivel-6/2535.py`](Strings/Nivel-6/2535.py) |
+| [2535](https://judge.beecrowd.com/pt/problems/view/2535) | Feira de Adoção | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/2535/`](Strings/Nivel-6/2535/) |
 | [2540](https://judge.beecrowd.com/pt/problems/view/2540) | Impeachment do Líder | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/2540/`](Iniciante/Nivel-4/2540/) |
 | [2542](https://judge.beecrowd.com/pt/problems/view/2542) | Iu-Di-Oh! | Iniciante | Nível 4 | Java | [`Iniciante/Nivel-4/2542.java`](Iniciante/Nivel-4/2542.java) |
 | [2543](https://judge.beecrowd.com/pt/problems/view/2543) | Jogatina UFPR | Iniciante | Nível 1 | C, C++, Java | [`Iniciante/Nivel-1/2543/`](Iniciante/Nivel-1/2543/) |
 | [2544](https://judge.beecrowd.com/pt/problems/view/2544) | Kage Bunshin no Jutsu | Iniciante | Nível 4 | C, C++, Java | [`Iniciante/Nivel-4/2544/`](Iniciante/Nivel-4/2544/) |
 | [2547](https://judge.beecrowd.com/pt/problems/view/2547) | Montanha-Russa | Iniciante | Nível 2 | C++ | [`Iniciante/Nivel-2/2547.cpp`](Iniciante/Nivel-2/2547.cpp) |
-| [2549](https://judge.beecrowd.com/pt/problems/view/2549) | Nomes de Usuários | Strings | Nível 9 | Python | [`Strings/Nivel-9/2549.py`](Strings/Nivel-9/2549.py) |
+| [2549](https://judge.beecrowd.com/pt/problems/view/2549) | Nomes de Usuários | Strings | Nível 9 | JavaScript, Python | [`Strings/Nivel-9/2549/`](Strings/Nivel-9/2549/) |
 | [2551](https://judge.beecrowd.com/pt/problems/view/2551) | Novo Recorde | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2551/`](Iniciante/Nivel-3/2551/) |
 | [2552](https://judge.beecrowd.com/pt/problems/view/2552) | PãodeQuejoSweeper | Iniciante | Nível 2 | Java | [`Iniciante/Nivel-2/2552.java`](Iniciante/Nivel-2/2552.java) |
 | [2554](https://judge.beecrowd.com/pt/problems/view/2554) | Pizza Antes de BH | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2554/`](Iniciante/Nivel-3/2554/) |
@@ -585,14 +609,14 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2653](https://judge.beecrowd.com/pt/problems/view/2653) | Dijkstra | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2653/`](Iniciante/Nivel-2/2653/) |
 | [2663](https://judge.beecrowd.com/pt/problems/view/2663) | Fase | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2663/`](Iniciante/Nivel-3/2663/) |
 | [2670](https://judge.beecrowd.com/pt/problems/view/2670) | Máquina de Café | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2670/`](Iniciante/Nivel-3/2670/) |
-| [2678](https://judge.beecrowd.com/pt/problems/view/2678) | Discagem de Voz | Strings | Nível 5 | Python | [`Strings/Nivel-5/2678.py`](Strings/Nivel-5/2678.py) |
+| [2678](https://judge.beecrowd.com/pt/problems/view/2678) | Discagem de Voz | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2678/`](Strings/Nivel-5/2678/) |
 | [2679](https://judge.beecrowd.com/pt/problems/view/2679) | Sucessor Par | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/2679.cpp`](Ad-Hoc/Nivel-1/2679.cpp) |
 | [2685](https://judge.beecrowd.com/pt/problems/view/2685) | A Mudança | Iniciante | Nível 2 | C, C++, Java | [`Iniciante/Nivel-2/2685/`](Iniciante/Nivel-2/2685/) |
 | [2686](https://judge.beecrowd.com/pt/problems/view/2686) | A Mudança Continua!! | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/2686/`](Iniciante/Nivel-5/2686/) |
-| [2690](https://judge.beecrowd.com/pt/problems/view/2690) | Nova Senha RA | Strings | Nível 5 | Python | [`Strings/Nivel-5/2690.py`](Strings/Nivel-5/2690.py) |
+| [2690](https://judge.beecrowd.com/pt/problems/view/2690) | Nova Senha RA | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2690/`](Strings/Nivel-5/2690/) |
 | [2691](https://judge.beecrowd.com/pt/problems/view/2691) | O Matemático | Strings | Nível 3 | C# | [`Strings/Nivel-3/2691.cs`](Strings/Nivel-3/2691.cs) |
 | [2694](https://judge.beecrowd.com/pt/problems/view/2694) | Problema com a Calculadora | Strings | Nível 1 | JavaScript | [`Strings/Nivel-1/2694.js`](Strings/Nivel-1/2694.js) |
-| [2697](https://judge.beecrowd.com/pt/problems/view/2697) | Sequencia Completa de Naebbirac | Strings | Nível 7 | Python | [`Strings/Nivel-7/2697.py`](Strings/Nivel-7/2697.py) |
+| [2697](https://judge.beecrowd.com/pt/problems/view/2697) | Sequencia Completa de Naebbirac | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/2697/`](Strings/Nivel-7/2697/) |
 | [2702](https://judge.beecrowd.com/pt/problems/view/2702) | Escolha Difícil | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/2702.cpp`](Iniciante/Nivel-1/2702.cpp) |
 | [2708](https://judge.beecrowd.com/pt/problems/view/2708) | Turistas no Parque Huacachina | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/2708.java`](Iniciante/Nivel-1/2708.java) |
 | [2709](https://judge.beecrowd.com/pt/problems/view/2709) | As Moedas de Robbie | Iniciante | Nível 9 | C, C#, C++, Java, JavaScript, Python, TypeScript | [`Iniciante/Nivel-9/2709/`](Iniciante/Nivel-9/2709/) |
@@ -605,7 +629,7 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2722](https://judge.beecrowd.com/pt/problems/view/2722) | Pegadinha de Evergreen | Strings | Nível 3 | C# | [`Strings/Nivel-3/2722.cs`](Strings/Nivel-3/2722.cs) |
 | [2724](https://judge.beecrowd.com/pt/problems/view/2724) | Ajude Patatatitu | Strings | Nível 4 | Java | [`Strings/Nivel-4/2724.java`](Strings/Nivel-4/2724.java) |
 | [2727](https://judge.beecrowd.com/pt/problems/view/2727) | Código Secreto | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2727/`](Iniciante/Nivel-3/2727/) |
-| [2728](https://judge.beecrowd.com/pt/problems/view/2728) | Grace Hopper, a Vovó do Cobol | Strings | Nível 6 | Python | [`Strings/Nivel-6/2728.py`](Strings/Nivel-6/2728.py) |
+| [2728](https://judge.beecrowd.com/pt/problems/view/2728) | Grace Hopper, a Vovó do Cobol | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/2728/`](Strings/Nivel-6/2728/) |
 | [2737](https://judge.beecrowd.com/pt/problems/view/2737) | Advogados | SQL | Nível 6 | PostgreSQL (SQL) | [`SQL/Nivel-6/2737.sql`](SQL/Nivel-6/2737.sql) |
 | [2738](https://judge.beecrowd.com/pt/problems/view/2738) | Concurso | SQL | Nível 4 | PostgreSQL (SQL) | [`SQL/Nivel-4/2738.sql`](SQL/Nivel-4/2738.sql) |
 | [2739](https://judge.beecrowd.com/pt/problems/view/2739) | Dia de Pagamento | SQL | Nível 6 | PostgreSQL (SQL) | [`SQL/Nivel-6/2739.sql`](SQL/Nivel-6/2739.sql) |
@@ -653,13 +677,13 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2813](https://judge.beecrowd.com/pt/problems/view/2813) | Evitando Chuva | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/2813/`](Iniciante/Nivel-4/2813/) |
 | [2815](https://judge.beecrowd.com/pt/problems/view/2815) | Digitador Gago | Strings | Nível 2 | C# | [`Strings/Nivel-2/2815.cs`](Strings/Nivel-2/2815.cs) |
 | [2823](https://judge.beecrowd.com/pt/problems/view/2823) | Eearliest Deadline First | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/2823/`](Iniciante/Nivel-4/2823/) |
-| [2824](https://judge.beecrowd.com/pt/problems/view/2824) | Pudim | Strings | Nível 9 | Python | [`Strings/Nivel-9/2824.py`](Strings/Nivel-9/2824.py) |
+| [2824](https://judge.beecrowd.com/pt/problems/view/2824) | Pudim | Strings | Nível 9 | JavaScript, Python | [`Strings/Nivel-9/2824/`](Strings/Nivel-9/2824/) |
 | [2826](https://judge.beecrowd.com/pt/problems/view/2826) | Léxico | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2826/`](Iniciante/Nivel-3/2826/) |
-| [2827](https://judge.beecrowd.com/pt/problems/view/2827) | Contador de Tokens | Strings | Nível 8 | Python | [`Strings/Nivel-8/2827.py`](Strings/Nivel-8/2827.py) |
+| [2827](https://judge.beecrowd.com/pt/problems/view/2827) | Contador de Tokens | Strings | Nível 8 | JavaScript, Python | [`Strings/Nivel-8/2827/`](Strings/Nivel-8/2827/) |
 | [2845](https://judge.beecrowd.com/pt/problems/view/2845) | Festa no Polo Norte | Iniciante | Nível 3 | C, C++, Java | [`Iniciante/Nivel-3/2845/`](Iniciante/Nivel-3/2845/) |
 | [2846](https://judge.beecrowd.com/pt/problems/view/2846) | Fibonot | Iniciante | Nível 4 | C++ | [`Iniciante/Nivel-4/2846/`](Iniciante/Nivel-4/2846/) |
 | [2850](https://judge.beecrowd.com/pt/problems/view/2850) | Papagaio Poliglota | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/2850/`](Iniciante/Nivel-4/2850/) |
-| [2852](https://judge.beecrowd.com/pt/problems/view/2852) | Troca de Mensagens | Strings | Nível 5 | Python | [`Strings/Nivel-5/2852.py`](Strings/Nivel-5/2852.py) |
+| [2852](https://judge.beecrowd.com/pt/problems/view/2852) | Troca de Mensagens | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2852/`](Strings/Nivel-5/2852/) |
 | [2861](https://judge.beecrowd.com/pt/problems/view/2861) | A Saída | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/2861.cpp`](Iniciante/Nivel-1/2861.cpp) |
 | [2862](https://judge.beecrowd.com/pt/problems/view/2862) | Inseto! | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/2862.cpp`](Iniciante/Nivel-1/2862.cpp) |
 | [2863](https://judge.beecrowd.com/pt/problems/view/2863) | Umil Bolt | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/2863/`](Iniciante/Nivel-4/2863/) |
@@ -676,11 +700,11 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [2949](https://judge.beecrowd.com/pt/problems/view/2949) | A Sociedade do Anel | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2949/`](Iniciante/Nivel-3/2949/) |
 | [2950](https://judge.beecrowd.com/pt/problems/view/2950) | As Duas Torres | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/2950.java`](Iniciante/Nivel-1/2950.java) |
 | [2951](https://judge.beecrowd.com/pt/problems/view/2951) | O Retorno do Rei | Iniciante | Nível 3 | Java | [`Iniciante/Nivel-3/2951.java`](Iniciante/Nivel-3/2951.java) |
-| [2954](https://judge.beecrowd.com/pt/problems/view/2954) | O Jogo | Strings | Nível 6 | Python | [`Strings/Nivel-6/2954.py`](Strings/Nivel-6/2954.py) |
+| [2954](https://judge.beecrowd.com/pt/problems/view/2954) | O Jogo | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/2954/`](Strings/Nivel-6/2954/) |
 | [2963](https://judge.beecrowd.com/pt/problems/view/2963) | Bobo da Corte | Iniciante | Nível 3 | Java | [`Iniciante/Nivel-3/2963.java`](Iniciante/Nivel-3/2963.java) |
 | [2968](https://judge.beecrowd.com/pt/problems/view/2968) | Hora da Corrida | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/2968/`](Iniciante/Nivel-5/2968/) |
-| [2974](https://judge.beecrowd.com/pt/problems/view/2974) | Fechadura | Strings | Nível 5 | Python | [`Strings/Nivel-5/2974.py`](Strings/Nivel-5/2974.py) |
-| [2975](https://judge.beecrowd.com/pt/problems/view/2975) | Anel | Strings | Nível 5 | C# | [`Strings/Nivel-5/2975.cs`](Strings/Nivel-5/2975.cs) |
+| [2974](https://judge.beecrowd.com/pt/problems/view/2974) | Fechadura | Strings | Nível 5 | JavaScript, Python | [`Strings/Nivel-5/2974/`](Strings/Nivel-5/2974/) |
+| [2975](https://judge.beecrowd.com/pt/problems/view/2975) | Anel | Strings | Nível 5 | C#, JavaScript | [`Strings/Nivel-5/2975/`](Strings/Nivel-5/2975/) |
 | [2982](https://judge.beecrowd.com/pt/problems/view/2982) | A Greve para ou Continua? | Iniciante | Nível 3 | C, C++ | [`Iniciante/Nivel-3/2982/`](Iniciante/Nivel-3/2982/) |
 | [2987](https://judge.beecrowd.com/pt/problems/view/2987) | Balão de Honra | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/2987.cpp`](Iniciante/Nivel-1/2987.cpp) |
 | [2988](https://judge.beecrowd.com/pt/problems/view/2988) | Campeonato Cearense | SQL | Nível 4 | PostgreSQL (SQL) | [`SQL/Nivel-4/2988.sql`](SQL/Nivel-4/2988.sql) |
@@ -705,19 +729,21 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [3047](https://judge.beecrowd.com/pt/problems/view/3047) | A idade de Dona Mônica | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/3047.java`](Iniciante/Nivel-1/3047.java) |
 | [3053](https://judge.beecrowd.com/pt/problems/view/3053) | Jogo Dos Copos | Iniciante | Nível 4 | Java | [`Iniciante/Nivel-4/3053.java`](Iniciante/Nivel-4/3053.java) |
 | [3055](https://judge.beecrowd.com/pt/problems/view/3055) | Nota Esquecida | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3055.cpp`](Iniciante/Nivel-1/3055.cpp) |
+| [3058](https://judge.beecrowd.com/pt/problems/view/3058) | Supermercado | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/3058.cpp`](Ad-Hoc/Nivel-1/3058.cpp) |
 | [3065](https://judge.beecrowd.com/pt/problems/view/3065) | Calculando | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/3065/`](Iniciante/Nivel-4/3065/) |
 | [3076](https://judge.beecrowd.com/pt/problems/view/3076) | Exercício de História | Iniciante | Nível 4 | C, C++ | [`Iniciante/Nivel-4/3076/`](Iniciante/Nivel-4/3076/) |
 | [3080](https://judge.beecrowd.com/pt/problems/view/3080) | Proteja os Dados | Strings | Nível 5 | C# | [`Strings/Nivel-5/3080.cs`](Strings/Nivel-5/3080.cs) |
-| [3083](https://judge.beecrowd.com/pt/problems/view/3083) | Emreh, Liug E As Strings | Strings | Nível 5 | C# | [`Strings/Nivel-5/3083.cs`](Strings/Nivel-5/3083.cs) |
+| [3083](https://judge.beecrowd.com/pt/problems/view/3083) | Emreh, Liug E As Strings | Strings | Nível 5 | C#, JavaScript | [`Strings/Nivel-5/3083/`](Strings/Nivel-5/3083/) |
 | [3084](https://judge.beecrowd.com/pt/problems/view/3084) | Relógio Antigo | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/3084/`](Iniciante/Nivel-5/3084/) |
 | [3088](https://judge.beecrowd.com/pt/problems/view/3088) | Correção de Texto | Strings | Nível 4 | C# | [`Strings/Nivel-4/3088.cs`](Strings/Nivel-4/3088.cs) |
 | [3089](https://judge.beecrowd.com/pt/problems/view/3089) | Presentes de Natal | Iniciante | Nível 7 | C, C#, C++, Java, JavaScript, Python | [`Iniciante/Nivel-7/3089/`](Iniciante/Nivel-7/3089/) |
 | [3091](https://judge.beecrowd.com/pt/problems/view/3091) | Resto 1.0 | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3091.cpp`](Iniciante/Nivel-1/3091.cpp) |
-| [3100](https://judge.beecrowd.com/pt/problems/view/3100) | Os Dígitos da Sorte | Strings | Nível 5 | C# | [`Strings/Nivel-5/3100.cs`](Strings/Nivel-5/3100.cs) |
-| [3103](https://judge.beecrowd.com/pt/problems/view/3103) | Número da Sorte | Strings | Nível 7 | Python | [`Strings/Nivel-7/3103.py`](Strings/Nivel-7/3103.py) |
-| [3118](https://judge.beecrowd.com/pt/problems/view/3118) | Bactérias, Suas Loucas! | Strings | Nível 5 | C# | [`Strings/Nivel-5/3118.cs`](Strings/Nivel-5/3118.cs) |
+| [3093](https://judge.beecrowd.com/pt/problems/view/3093) | Truco da Galera 1.0 | Ad-Hoc | Nível 1 | C++ | [`Ad-Hoc/Nivel-1/3093.cpp`](Ad-Hoc/Nivel-1/3093.cpp) |
+| [3100](https://judge.beecrowd.com/pt/problems/view/3100) | Os Dígitos da Sorte | Strings | Nível 5 | C#, JavaScript | [`Strings/Nivel-5/3100/`](Strings/Nivel-5/3100/) |
+| [3103](https://judge.beecrowd.com/pt/problems/view/3103) | Número da Sorte | Strings | Nível 7 | JavaScript, Python | [`Strings/Nivel-7/3103/`](Strings/Nivel-7/3103/) |
+| [3118](https://judge.beecrowd.com/pt/problems/view/3118) | Bactérias, Suas Loucas! | Strings | Nível 5 | C#, JavaScript | [`Strings/Nivel-5/3118/`](Strings/Nivel-5/3118/) |
 | [3140](https://judge.beecrowd.com/pt/problems/view/3140) | Copiando e Colando Código | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3140.cpp`](Iniciante/Nivel-1/3140.cpp) |
-| [3141](https://judge.beecrowd.com/pt/problems/view/3141) | Dúvida Etária | Strings | Nível 5 | C# | [`Strings/Nivel-5/3141.cs`](Strings/Nivel-5/3141.cs) |
+| [3141](https://judge.beecrowd.com/pt/problems/view/3141) | Dúvida Etária | Strings | Nível 5 | C#, JavaScript | [`Strings/Nivel-5/3141/`](Strings/Nivel-5/3141/) |
 | [3142](https://judge.beecrowd.com/pt/problems/view/3142) | Excel Bugado | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3142.cpp`](Iniciante/Nivel-1/3142.cpp) |
 | [3143](https://judge.beecrowd.com/pt/problems/view/3143) | Fugindo do Celular | Strings | Nível 5 | C# | [`Strings/Nivel-5/3143.cs`](Strings/Nivel-5/3143.cs) |
 | [3145](https://judge.beecrowd.com/pt/problems/view/3145) | Uma Jornada Inesperada | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3145.cpp`](Iniciante/Nivel-1/3145.cpp) |
@@ -727,12 +753,12 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 | [3159](https://judge.beecrowd.com/pt/problems/view/3159) | Tijolão | Strings | Nível 2 | C# | [`Strings/Nivel-2/3159.cs`](Strings/Nivel-2/3159.cs) |
 | [3161](https://judge.beecrowd.com/pt/problems/view/3161) | As Frutas Esquecidas | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/3161.java`](Iniciante/Nivel-1/3161.java) |
 | [3162](https://judge.beecrowd.com/pt/problems/view/3162) | Comunicação Espacial | Iniciante | Nível 4 | Java | [`Iniciante/Nivel-4/3162.java`](Iniciante/Nivel-4/3162.java) |
-| [3166](https://judge.beecrowd.com/pt/problems/view/3166) | Procurando Palavras na Diagonal Principal | Strings | Nível 6 | Python | [`Strings/Nivel-6/3166.py`](Strings/Nivel-6/3166.py) |
-| [3167](https://judge.beecrowd.com/pt/problems/view/3167) | Procurando Palavras na Diagonal Secundária | Strings | Nível 6 | Python | [`Strings/Nivel-6/3167.py`](Strings/Nivel-6/3167.py) |
+| [3166](https://judge.beecrowd.com/pt/problems/view/3166) | Procurando Palavras na Diagonal Principal | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/3166/`](Strings/Nivel-6/3166/) |
+| [3167](https://judge.beecrowd.com/pt/problems/view/3167) | Procurando Palavras na Diagonal Secundária | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/3167/`](Strings/Nivel-6/3167/) |
 | [3170](https://judge.beecrowd.com/pt/problems/view/3170) | Bolinhas de Natal | Iniciante | Nível 1 | C++ | [`Iniciante/Nivel-1/3170.cpp`](Iniciante/Nivel-1/3170.cpp) |
 | [3173](https://judge.beecrowd.com/pt/problems/view/3173) | Estrela de Natal | Ad-Hoc | Nível 2 | Java | [`Ad-Hoc/Nivel-2/3173.java`](Ad-Hoc/Nivel-2/3173.java) |
 | [3174](https://judge.beecrowd.com/pt/problems/view/3174) | Grupo de Trabalho do Noel | Iniciante | Nível 1 | Java | [`Iniciante/Nivel-1/3174.java`](Iniciante/Nivel-1/3174.java) |
-| [3180](https://judge.beecrowd.com/pt/problems/view/3180) | Roubo de Código | Strings | Nível 6 | Python | [`Strings/Nivel-6/3180.py`](Strings/Nivel-6/3180.py) |
+| [3180](https://judge.beecrowd.com/pt/problems/view/3180) | Roubo de Código | Strings | Nível 6 | JavaScript, Python | [`Strings/Nivel-6/3180/`](Strings/Nivel-6/3180/) |
 | [3209](https://judge.beecrowd.com/pt/problems/view/3209) | Tomadas Elétricas | Ad-Hoc | Nível 5 | Java | [`Ad-Hoc/Nivel-5/3209.java`](Ad-Hoc/Nivel-5/3209.java) |
 | [3214](https://judge.beecrowd.com/pt/problems/view/3214) | Refrigerante | Iniciante | Nível 2 | C++ | [`Iniciante/Nivel-2/3214.cpp`](Iniciante/Nivel-2/3214.cpp) |
 | [3224](https://judge.beecrowd.com/pt/problems/view/3224) | Aaah! | Iniciante | Nível 5 | C, C++ | [`Iniciante/Nivel-5/3224/`](Iniciante/Nivel-5/3224/) |
@@ -781,30 +807,20 @@ Inventário de algoritmos, estruturas de dados e técnicas de SQL **identificado
 
 </details>
 
-
-## 📁 Estrutura de Pastas
-
-As soluções seguem uma hierarquia consistente agrupada por **categoria**, **nível de dificuldade** e **ID do problema** (quando resolvido em múltiplas linguagens ou tentativas):
-
-```
-Beecrowd-Resolutions/
-├── <Category>/                      # Iniciante, Strings, SQL, Ad-Hoc, Paradigmas
-│   ├── Nivel-<1-10>/                # Subdivisão por nível de dificuldade do Beecrowd
-│   │   ├── <ID>/                    # Pasta criada quando resolvido em múltiplas linguagens/tentativas
-│   │   │   ├── <ID>.cpp
-│   │   │   ├── <ID>.py
-│   │   │   └── <ID>.java
-│   │   └── <ID>.<ext>               # Arquivo único quando resolvido em uma linguagem
-```
-
-Cada arquivo-fonte inclui um cabeçalho de metadados padronizado:
-```c
-/*
- * Beecrowd | 1001 - Extremamente Básico
- * Categoria: Iniciante | Nível 4 | Assunto: Sequencial
- * Link: https://judge.beecrowd.com/pt/problems/view/1001
- */
-```
-
 ---
 
+## 📋 Metodologia, Referências e Créditos
+
+### Metodologia de Classificação e Contagem
+- **Identificação de Conceitos:** Os tópicos algorítmicos e técnicos são obtidos combinando os assuntos oficiais do Beecrowd com inspeção direta do código-fonte e comentários nos problemas originalmente marcados como *Desconhecido* (`-` / `Desconhecido`).
+- **Cobertura Multi-Linguagem:** A métrica de **193 problemas multi-linguagem** contabiliza IDs únicos que possuem soluções aceitas em **pelo menos duas linguagens de programação distintas** (diferenciando-se do total de submissões aceitas, que inclui múltiplas tentativas na mesma linguagem).
+- **Denominadores:** Os percentuais de conclusão por categoria consideram todo o catálogo oficial do Beecrowd (**2.443 problemas** nas 9 categorias). A distribuição por dificuldade separa explicitamente os percentuais sobre problemas únicos (*N* = 553) dos percentuais sobre o total de submissões aceitas (*N* = 924).
+- **Data de Referência:** Todos os rankings, pontuações e contagens refletem dados verificados em **16 de dezembro de 2026**.
+
+### Referências Oficiais
+- **Perfil e Estatísticas no Beecrowd:** [judge.beecrowd.com/pt/users/statistics/831411](https://judge.beecrowd.com/pt/users/statistics/831411)
+- **Ranking Institucional da UTFPR:** [judge.beecrowd.com/pt/users/university/utfpr](https://judge.beecrowd.com/pt/users/university/utfpr)
+- **Catálogo de Problemas do Beecrowd:** [judge.beecrowd.com/pt/categories](https://judge.beecrowd.com/pt/categories)
+
+### Créditos e Agradecimentos
+- Fluxo inicial de extração de submissões inspirado e viabilizado pelo projeto **[NnR2D2/beecrowd-code-downloader](https://github.com/NnR2D2/beecrowd-code-downloader)** — todos os créditos ao autor original pela ferramenta de download das soluções do Beecrowd.
