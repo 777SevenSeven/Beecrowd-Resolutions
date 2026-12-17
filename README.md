@@ -98,7 +98,7 @@ Solutions span **8 distinct technologies** (**7 programming languages** plus **P
 [![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-42%20of%20859%20%284.9%25%29-orange)](Ad-Hoc/)
 [![Paradigms](https://img.shields.io/badge/Paradigms-1%20of%20221%20%280.5%25%29-yellow)](Paradigmas/)
 
-<p align="center"><img src="assets/charts/category-progress.svg" alt="Radar chart: progress across the nine Beecrowd categories" width="520"></p>
+<p align="center"><img src="assets/charts/judge-radar.png" alt="Radar chart from Beecrowd judge statistics: category completion — SQL 100%, Beginner 99%, Strings 88%, Ad-Hoc 4%" width="420"></p>
 
 | Category | Solved of Total | Progress (%) |
 |:---|:---:|:---:|
