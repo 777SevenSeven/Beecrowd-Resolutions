@@ -74,6 +74,8 @@ A curated selection of the most technically interesting implementations in this 
 
 Solutions span **8 distinct technologies** (**7 programming languages** plus **PostgreSQL**), with **193 unique problems** solved in at least two different languages to compare paradigms, memory models, and runtime efficiency.
 
+<p align="center"><img src="assets/charts/languages.svg" alt="Bar chart: accepted submissions per technology — C 262, C++ 230, Java 123, JavaScript 88, C# 84, Python 71, PostgreSQL 53, TypeScript 13" width="560"></p>
+
 | Type | Language / Technology | Accepted Submissions | Share (%) |
 |:---|:---|:---:|:---:|
 | Programming Language | **C** | 262 | 28.4% |
@@ -114,6 +116,8 @@ Solutions span **8 distinct technologies** (**7 programming languages** plus **P
 ---
 
 ## 🎯 Difficulty Level Distribution
+
+<p align="center"><img src="assets/charts/difficulty-levels.svg" alt="Bar chart: unique problems solved per Beecrowd level 1-10, levels 8-10 highlighted" width="640"></p>
 
 | Level | Unique Problems | % of Problems (553) | Accepted Submissions | % of Submissions (924) |
 |:---:|:---:|:---:|:---:|:---:|

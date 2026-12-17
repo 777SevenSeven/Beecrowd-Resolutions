@@ -74,6 +74,8 @@ Uma seleção das implementações tecnicamente mais interessantes deste reposit
 
 As soluções abrangem **8 tecnologias distintas** (**7 linguagens de programação** mais **PostgreSQL**), com **193 problemas únicos** resolvidos em pelo menos duas linguagens diferentes para comparar paradigmas, gerenciamento de memória e desempenho.
 
+<p align="center"><img src="assets/charts/languages.svg" alt="Gráfico de barras: submissões aceitas por tecnologia — C 262, C++ 230, Java 123, JavaScript 88, C# 84, Python 71, PostgreSQL 53, TypeScript 13" width="560"></p>
+
 | Tipo | Linguagem / Tecnologia | Submissões Aceitas | Participação (%) |
 |:---|:---|:---:|:---:|
 | Linguagem de Programação | **C** | 262 | 28.4% |
@@ -114,6 +116,8 @@ As soluções abrangem **8 tecnologias distintas** (**7 linguagens de programaç
 ---
 
 ## 🎯 Distribuição por Nível de Dificuldade
+
+<p align="center"><img src="assets/charts/difficulty-levels.svg" alt="Gráfico de barras: problemas únicos resolvidos por nível 1-10 do Beecrowd, níveis 8-10 destacados" width="640"></p>
 
 | Nível | Problemas Únicos | % dos Problemas (553) | Submissões Aceitas | % das Submissões (924) |
 |:---:|:---:|:---:|:---:|:---:|
