@@ -830,3 +830,7 @@ Inventory of **49 algorithmic and technical concepts** identified and verified a
 
 ### Credits & Acknowledgments
 - Initial submission scraping workflow inspired by and bootstrapped with **[NnR2D2/beecrowd-code-downloader](https://github.com/NnR2D2/beecrowd-code-downloader)** — full credit to the original author for the Beecrowd code downloader project.
+
+## ⭐ Like what you see?
+
+If this catalog helps you discover a learning opportunity or a practice problem, consider giving it a star — it helps others find it too.

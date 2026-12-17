@@ -830,3 +830,7 @@ Inventário de **49 conceitos algorítmicos e técnicos** identificados e verifi
 
 ### Créditos e Agradecimentos
 - Fluxo inicial de extração de submissões inspirado e viabilizado pelo projeto **[NnR2D2/beecrowd-code-downloader](https://github.com/NnR2D2/beecrowd-code-downloader)** — todos os créditos ao autor original pela ferramenta de download das soluções do Beecrowd.
+
+## ⭐ Gostou do que viu?
+
+Se este catálogo ajudar você a descobrir uma oportunidade de aprendizado ou um problema para praticar, considere dar uma estrela — ajuda outras pessoas a encontrá-lo.
