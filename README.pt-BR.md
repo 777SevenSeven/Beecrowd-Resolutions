@@ -96,6 +96,8 @@ As soluções abrangem **8 tecnologias distintas** (**7 linguagens de programaç
 [![Ad-Hoc](https://img.shields.io/badge/Ad--Hoc-42%20de%20859%20%284,9%25%29-orange)](Ad-Hoc/)
 [![Paradigmas](https://img.shields.io/badge/Paradigmas-1%20de%20221%20%280,5%25%29-yellow)](Paradigmas/)
 
+<p align="center"><img src="assets/charts/category-progress.svg" alt="Gráfico radar: progresso nas nove categorias do Beecrowd" width="520"></p>
+
 | Categoria | Resolvidos de Total | Progresso (%) |
 |:---|:---:|:---:|
 | [**Iniciante (Beginner)**](Iniciante/) | **319** de 325 | 98.2% |
